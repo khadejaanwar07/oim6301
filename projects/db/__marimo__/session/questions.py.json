@@ -73,7 +73,14 @@
     {
       "id": "PKri",
       "code_hash": "e022e18563f3cd656c3e4f49f3e3015b",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='PKri-0' random-id='6e3fe7b9-6b85-0d15-bf5d-0294fa6060c9'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;product&#92;&quot;:&#92;&quot;Mocha&#92;&quot;,&#92;&quot;units_sold&#92;&quot;:&#92;&quot;35&#92;&quot;},{&#92;&quot;product&#92;&quot;:&#92;&quot;Drip Coffee&#92;&quot;,&#92;&quot;units_sold&#92;&quot;:&#92;&quot;33&#92;&quot;},{&#92;&quot;product&#92;&quot;:&#92;&quot;Blueberry Muffin&#92;&quot;,&#92;&quot;units_sold&#92;&quot;:&#92;&quot;30&#92;&quot;}]&quot;' data-total-rows='3' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;product&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;units_sold&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -105,7 +112,14 @@
     {
       "id": "BYtC",
       "code_hash": "a427c9b3b05cfa21469d362e805bc8e1",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='BYtC-0' random-id='27615351-22d9-4a80-0de4-330e0a9745bd'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;category&#92;&quot;:&#92;&quot;coffee&#92;&quot;,&#92;&quot;total_revenue&#92;&quot;:&#92;&quot;11495.74&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;3926.90&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;7568.84&#92;&quot;},{&#92;&quot;category&#92;&quot;:&#92;&quot;food&#92;&quot;,&#92;&quot;total_revenue&#92;&quot;:&#92;&quot;8324.77&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;3865.12&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;4459.65&#92;&quot;},{&#92;&quot;category&#92;&quot;:&#92;&quot;tea&#92;&quot;,&#92;&quot;total_revenue&#92;&quot;:&#92;&quot;4954.58&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;2016.79&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;2937.79&#92;&quot;},{&#92;&quot;category&#92;&quot;:&#92;&quot;other&#92;&quot;,&#92;&quot;total_revenue&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;total_cost&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;margin&#92;&quot;:&#92;&quot;0.00&#92;&quot;}]&quot;' data-total-rows='4' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;category&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;total_revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;total_cost&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;margin&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -137,7 +151,14 @@
     {
       "id": "emfo",
       "code_hash": "4a0f7cb4660ad93fe3c4baf3bf3a2104",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='emfo-0' random-id='dbebf223-0e17-470a-d35b-dabfb04032c9'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;member_id&#92;&quot;:40,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member40&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:30,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;685.34&#92;&quot;,&#92;&quot;average_order&#92;&quot;:22.84},{&#92;&quot;member_id&#92;&quot;:41,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member41&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:29,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;612.99&#92;&quot;,&#92;&quot;average_order&#92;&quot;:21.14},{&#92;&quot;member_id&#92;&quot;:29,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member29&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:27,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;601.24&#92;&quot;,&#92;&quot;average_order&#92;&quot;:22.27},{&#92;&quot;member_id&#92;&quot;:19,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member19&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:27,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;573.11&#92;&quot;,&#92;&quot;average_order&#92;&quot;:21.23},{&#92;&quot;member_id&#92;&quot;:15,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member15&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:22,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;555.95&#92;&quot;,&#92;&quot;average_order&#92;&quot;:25.27},{&#92;&quot;member_id&#92;&quot;:22,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member22&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:24,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;513.00&#92;&quot;,&#92;&quot;average_order&#92;&quot;:21.38},{&#92;&quot;member_id&#92;&quot;:42,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member42&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:22,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;512.45&#92;&quot;,&#92;&quot;average_order&#92;&quot;:23.29},{&#92;&quot;member_id&#92;&quot;:7,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member7&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:22,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;505.96&#92;&quot;,&#92;&quot;average_order&#92;&quot;:23.0},{&#92;&quot;member_id&#92;&quot;:16,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member16&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:23,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;496.75&#92;&quot;,&#92;&quot;average_order&#92;&quot;:21.6},{&#92;&quot;member_id&#92;&quot;:20,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member20&#92;&quot;,&#92;&quot;number_of_orders&#92;&quot;:20,&#92;&quot;total_spent&#92;&quot;:&#92;&quot;494.97&#92;&quot;,&#92;&quot;average_order&#92;&quot;:24.75}]&quot;' data-total-rows='32' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;member_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;first_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;number_of_orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;total_spent&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;average_order&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -169,7 +190,14 @@
     {
       "id": "iLit",
       "code_hash": "672c962b91785f23cb5c8081eea94019",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='iLit-0' random-id='f016382b-0910-518e-28cf-9b4ba2c365ad'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;order_id&#92;&quot;:1,&#92;&quot;order_total&#92;&quot;:&#92;&quot;5.24&#92;&quot;,&#92;&quot;payment_total&#92;&quot;:&#92;&quot;6.24&#92;&quot;,&#92;&quot;difference&#92;&quot;:&#92;&quot;1.00&#92;&quot;},{&#92;&quot;order_id&#92;&quot;:2,&#92;&quot;order_total&#92;&quot;:&#92;&quot;38.50&#92;&quot;,&#92;&quot;payment_total&#92;&quot;:&#92;&quot;39.50&#92;&quot;,&#92;&quot;difference&#92;&quot;:&#92;&quot;1.00&#92;&quot;}]&quot;' data-total-rows='2' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;order_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;order_total&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;payment_total&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;difference&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -201,7 +229,14 @@
     {
       "id": "qnkX",
       "code_hash": "54d0ed3568e44386aed84a438bd40598",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='qnkX-0' random-id='d2ad0996-0c66-cf2e-1bb5-4b17bc4b0e05'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;member_id&#92;&quot;:46,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member46&#92;&quot;,&#92;&quot;join_date&#92;&quot;:&#92;&quot;2025-07-26&#92;&quot;},{&#92;&quot;member_id&#92;&quot;:47,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member47&#92;&quot;,&#92;&quot;join_date&#92;&quot;:&#92;&quot;2025-01-11&#92;&quot;},{&#92;&quot;member_id&#92;&quot;:48,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member48&#92;&quot;,&#92;&quot;join_date&#92;&quot;:&#92;&quot;2025-02-14&#92;&quot;},{&#92;&quot;member_id&#92;&quot;:49,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member49&#92;&quot;,&#92;&quot;join_date&#92;&quot;:&#92;&quot;2025-07-05&#92;&quot;},{&#92;&quot;member_id&#92;&quot;:50,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Member50&#92;&quot;,&#92;&quot;join_date&#92;&quot;:&#92;&quot;2025-04-21&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;member_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;first_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;join_date&quot;,[&quot;date&quot;,&quot;date&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -233,7 +268,14 @@
     {
       "id": "DnEU",
       "code_hash": "d8ffe949ed7f0c298fdc6e78c8801565",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='DnEU-0' random-id='c5622a0f-c00e-3718-10d9-dc097746121f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;month&#92;&quot;:&#92;&quot;2025-11&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:92,&#92;&quot;orders_using_points&#92;&quot;:44,&#92;&quot;points_percentage&#92;&quot;:47.83},{&#92;&quot;month&#92;&quot;:&#92;&quot;2025-12&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:94,&#92;&quot;orders_using_points&#92;&quot;:47,&#92;&quot;points_percentage&#92;&quot;:50.0},{&#92;&quot;month&#92;&quot;:&#92;&quot;2026-01&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:102,&#92;&quot;orders_using_points&#92;&quot;:43,&#92;&quot;points_percentage&#92;&quot;:42.16},{&#92;&quot;month&#92;&quot;:&#92;&quot;2026-02&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:85,&#92;&quot;orders_using_points&#92;&quot;:31,&#92;&quot;points_percentage&#92;&quot;:36.47},{&#92;&quot;month&#92;&quot;:&#92;&quot;2026-03&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:101,&#92;&quot;orders_using_points&#92;&quot;:40,&#92;&quot;points_percentage&#92;&quot;:39.6},{&#92;&quot;month&#92;&quot;:&#92;&quot;2026-04&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:120,&#92;&quot;orders_using_points&#92;&quot;:53,&#92;&quot;points_percentage&#92;&quot;:44.17},{&#92;&quot;month&#92;&quot;:&#92;&quot;2026-05&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:96,&#92;&quot;orders_using_points&#92;&quot;:52,&#92;&quot;points_percentage&#92;&quot;:54.17},{&#92;&quot;month&#92;&quot;:&#92;&quot;2026-06&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:111,&#92;&quot;orders_using_points&#92;&quot;:46,&#92;&quot;points_percentage&#92;&quot;:41.44},{&#92;&quot;month&#92;&quot;:&#92;&quot;2026-07&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:97,&#92;&quot;orders_using_points&#92;&quot;:48,&#92;&quot;points_percentage&#92;&quot;:49.48},{&#92;&quot;month&#92;&quot;:&#92;&quot;2026-08&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:89,&#92;&quot;orders_using_points&#92;&quot;:35,&#92;&quot;points_percentage&#92;&quot;:39.33}]&quot;' data-total-rows='13' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;month&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;total_orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;orders_using_points&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;points_percentage&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -265,7 +307,14 @@
     {
       "id": "Pvdt",
       "code_hash": "8304a009f96cbf5f4bb0767c58c9d59c",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Pvdt-0' random-id='2b3f2b44-d6e3-452e-aac7-48cf4a0d286c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;product_id&#92;&quot;:24,&#92;&quot;name&#92;&quot;:&#92;&quot;Bottled Water&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;other&#92;&quot;,&#92;&quot;available_today&#92;&quot;:false},{&#92;&quot;product_id&#92;&quot;:25,&#92;&quot;name&#92;&quot;:&#92;&quot;Orange Juice&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;other&#92;&quot;,&#92;&quot;available_today&#92;&quot;:false}]&quot;' data-total-rows='2' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;product_id&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;category&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;available_today&quot;,[&quot;boolean&quot;,&quot;bool&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -297,7 +346,14 @@
     {
       "id": "nHfw",
       "code_hash": "33c17eeef3e1dc04269e5290e873f904",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='nHfw-0' random-id='deca1710-bfca-773f-23fe-5c88c4642297'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;product&#92;&quot;:&#92;&quot;Cold Brew&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;coffee&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:107,&#92;&quot;average_options&#92;&quot;:1.63},{&#92;&quot;product&#92;&quot;:&#92;&quot;Espresso&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;coffee&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:109,&#92;&quot;average_options&#92;&quot;:1.61},{&#92;&quot;product&#92;&quot;:&#92;&quot;Black Tea&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;tea&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:101,&#92;&quot;average_options&#92;&quot;:1.54},{&#92;&quot;product&#92;&quot;:&#92;&quot;Mocha&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;coffee&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:106,&#92;&quot;average_options&#92;&quot;:1.54},{&#92;&quot;product&#92;&quot;:&#92;&quot;Flat White&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;coffee&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:107,&#92;&quot;average_options&#92;&quot;:1.52},{&#92;&quot;product&#92;&quot;:&#92;&quot;Iced Latte&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;coffee&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:113,&#92;&quot;average_options&#92;&quot;:1.52},{&#92;&quot;product&#92;&quot;:&#92;&quot;Matcha Latte&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;tea&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:97,&#92;&quot;average_options&#92;&quot;:1.45},{&#92;&quot;product&#92;&quot;:&#92;&quot;Iced Tea&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;tea&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:100,&#92;&quot;average_options&#92;&quot;:1.44},{&#92;&quot;product&#92;&quot;:&#92;&quot;Cappuccino&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;coffee&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:111,&#92;&quot;average_options&#92;&quot;:1.4},{&#92;&quot;product&#92;&quot;:&#92;&quot;Drip Coffee&#92;&quot;,&#92;&quot;category&#92;&quot;:&#92;&quot;coffee&#92;&quot;,&#92;&quot;number_of_lines&#92;&quot;:104,&#92;&quot;average_options&#92;&quot;:1.4}]&quot;' data-total-rows='15' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;product&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;category&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;number_of_lines&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;average_options&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -329,7 +385,14 @@
     {
       "id": "pHFh",
       "code_hash": "4522958dff6b0346c9db871f784f2140",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='pHFh-0' random-id='511f3723-2cee-8bea-bbad-75f643bdf282'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;channel&#92;&quot;:&#92;&quot;counter&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:591,&#92;&quot;total_revenue&#92;&quot;:&#92;&quot;12522.14&#92;&quot;,&#92;&quot;average_order_value&#92;&quot;:21.19},{&#92;&quot;channel&#92;&quot;:&#92;&quot;app&#92;&quot;,&#92;&quot;total_orders&#92;&quot;:609,&#92;&quot;total_revenue&#92;&quot;:&#92;&quot;12252.95&#92;&quot;,&#92;&quot;average_order_value&#92;&quot;:20.12}]&quot;' data-total-rows='2' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;channel&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;total_orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;total_revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;average_order_value&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -361,7 +424,14 @@
     {
       "id": "TRpd",
       "code_hash": "5ec0c0246ad088b538ff1002b272f08c",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='TRpd-0' random-id='b6aca873-802d-541b-0d7a-8951bfc33385'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Tuesday&#92;&quot;,&#92;&quot;days_with_orders&#92;&quot;:51,&#92;&quot;total_orders&#92;&quot;:&#92;&quot;183&#92;&quot;,&#92;&quot;average_daily_orders&#92;&quot;:3.59},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Wednesday&#92;&quot;,&#92;&quot;days_with_orders&#92;&quot;:50,&#92;&quot;total_orders&#92;&quot;:&#92;&quot;179&#92;&quot;,&#92;&quot;average_daily_orders&#92;&quot;:3.58},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Monday&#92;&quot;,&#92;&quot;days_with_orders&#92;&quot;:49,&#92;&quot;total_orders&#92;&quot;:&#92;&quot;174&#92;&quot;,&#92;&quot;average_daily_orders&#92;&quot;:3.55},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Saturday&#92;&quot;,&#92;&quot;days_with_orders&#92;&quot;:52,&#92;&quot;total_orders&#92;&quot;:&#92;&quot;181&#92;&quot;,&#92;&quot;average_daily_orders&#92;&quot;:3.48},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Thursday&#92;&quot;,&#92;&quot;days_with_orders&#92;&quot;:52,&#92;&quot;total_orders&#92;&quot;:&#92;&quot;176&#92;&quot;,&#92;&quot;average_daily_orders&#92;&quot;:3.38},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Sunday&#92;&quot;,&#92;&quot;days_with_orders&#92;&quot;:51,&#92;&quot;total_orders&#92;&quot;:&#92;&quot;165&#92;&quot;,&#92;&quot;average_daily_orders&#92;&quot;:3.24},{&#92;&quot;day_of_week&#92;&quot;:&#92;&quot;Friday&#92;&quot;,&#92;&quot;days_with_orders&#92;&quot;:50,&#92;&quot;total_orders&#92;&quot;:&#92;&quot;142&#92;&quot;,&#92;&quot;average_daily_orders&#92;&quot;:2.84}]&quot;' data-total-rows='7' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;day_of_week&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;days_with_orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;total_orders&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]],[&quot;average_daily_orders&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -397,7 +467,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='yCnT-0' random-id='2ff5f77e-dbd7-7a3c-95a6-0642ccf5bfa0'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;channel_revenue&#92;&quot;:&#92;&quot;24775.09&#92;&quot;,&#92;&quot;independent_revenue&#92;&quot;:&#92;&quot;24775.09&#92;&quot;,&#92;&quot;difference&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;numbers_match&#92;&quot;:true}]&quot;' data-total-rows='1' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;channel_revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;independent_revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;difference&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;numbers_match&quot;,[&quot;boolean&quot;,&quot;bool&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='yCnT-0' random-id='8c6490a3-57f7-1992-3849-4951cc8e7bf9'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;channel_revenue&#92;&quot;:&#92;&quot;24775.09&#92;&quot;,&#92;&quot;independent_revenue&#92;&quot;:&#92;&quot;24775.09&#92;&quot;,&#92;&quot;difference&#92;&quot;:&#92;&quot;0.00&#92;&quot;,&#92;&quot;numbers_match&#92;&quot;:true}]&quot;' data-total-rows='1' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;channel_revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;independent_revenue&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;difference&quot;,[&quot;number&quot;,&quot;decimal[38,2]&quot;]],[&quot;numbers_match&quot;,[&quot;boolean&quot;,&quot;bool&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -419,7 +489,14 @@
     {
       "id": "kqZH",
       "code_hash": "3a75e1d752d30e98be03f30f57416ee2",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='kqZH-0' random-id='e5096ffe-4b02-b7e1-35c6-6fc2e9cb63ae'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;mismatches_found&#92;&quot;:2,&#92;&quot;expected_mismatches&#92;&quot;:2,&#92;&quot;order_ids&#92;&quot;:&#92;&quot;1, 2&#92;&quot;,&#92;&quot;check_passed&#92;&quot;:true}]&quot;' data-total-rows='1' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;mismatches_found&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;expected_mismatches&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;order_ids&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;check_passed&quot;,[&quot;boolean&quot;,&quot;bool&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -463,7 +540,7 @@
     },
     {
       "id": "SdmI",
-      "code_hash": "de0053513bee4b44b0c1d2db66213e50",
+      "code_hash": "175ec0eaa25e55edc12c46994392a7eb",
       "outputs": [
         {
           "type": "data",
@@ -481,7 +558,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='lgWD-0' random-id='dc2f677e-4326-b9bf-c665-37f5e82ab816'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;actual_joined_rows&#92;&quot;:3490}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;actual_joined_rows&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='lgWD-0' random-id='3813553f-b434-84e0-b5fb-6e99285b85d1'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;actual_joined_rows&#92;&quot;:3490}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;actual_joined_rows&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -534,7 +611,7 @@
     },
     {
       "id": "jxvo",
-      "code_hash": "e10de47fb225d4e595ee3816fd330aba",
+      "code_hash": "877589a90766613173acee377155a854",
       "outputs": [],
       "console": []
     },

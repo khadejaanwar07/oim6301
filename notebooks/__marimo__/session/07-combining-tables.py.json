@@ -116,7 +116,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='BYtC-0' random-id='75821e45-92da-5d51-ea87-73674bd4cb8c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;table_name&#92;&quot;:&#92;&quot;categories&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;customers&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;employee_territories&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;employees&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;order_details&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;orders&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;products&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;regions&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;shippers&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;suppliers&#92;&quot;}]&quot;' data-total-rows='11' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;table_name&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='BYtC-0' random-id='da74a04f-e00d-e4ae-d255-2c0bd5005415'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;table_name&#92;&quot;:&#92;&quot;categories&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;customers&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;employee_territories&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;employees&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;order_details&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;orders&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;products&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;regions&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;shippers&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;suppliers&#92;&quot;}]&quot;' data-total-rows='11' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;table_name&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -142,7 +142,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='Kclp-0' random-id='a2e3345e-0323-7c63-1e23-f46561783504'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;column_name&#92;&quot;:&#92;&quot;OrderID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;column_name&#92;&quot;:&#92;&quot;ProductID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;column_name&#92;&quot;:&#92;&quot;UnitPrice&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;DECIMAL(12,4)&#92;&quot;},{&#92;&quot;column_name&#92;&quot;:&#92;&quot;Quantity&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;column_name&#92;&quot;:&#92;&quot;Discount&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;DOUBLE&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;column_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;data_type&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='Kclp-0' random-id='d884737d-7f5b-583f-51db-c5cbd8e58b17'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;column_name&#92;&quot;:&#92;&quot;OrderID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;column_name&#92;&quot;:&#92;&quot;ProductID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;column_name&#92;&quot;:&#92;&quot;UnitPrice&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;DECIMAL(12,4)&#92;&quot;},{&#92;&quot;column_name&#92;&quot;:&#92;&quot;Quantity&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;column_name&#92;&quot;:&#92;&quot;Discount&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;DOUBLE&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;column_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;data_type&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -181,7 +181,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='nWHF-0' random-id='9a59e6b9-58b4-1fdc-d050-ddbd0e96ce2d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Boston&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;population&#92;&quot;:673458,&#92;&quot;county_population&#92;&quot;:793144},{&#92;&quot;name&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;population&#92;&quot;:211286,&#92;&quot;county_population&#92;&quot;:881248},{&#92;&quot;name&#92;&quot;:&#92;&quot;Springfield&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;population&#92;&quot;:154888,&#92;&quot;county_population&#92;&quot;:464151},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cambridge&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:121186,&#92;&quot;county_population&#92;&quot;:1668956},{&#92;&quot;name&#92;&quot;:&#92;&quot;Lowell&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:120418,&#92;&quot;county_population&#92;&quot;:1668956}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;county_population&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='nWHF-0' random-id='f39227e5-a54b-c2bf-2efe-8338eb44948d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Boston&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;population&#92;&quot;:673458,&#92;&quot;county_population&#92;&quot;:793144},{&#92;&quot;name&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Worcester&#92;&quot;,&#92;&quot;population&#92;&quot;:211286,&#92;&quot;county_population&#92;&quot;:881248},{&#92;&quot;name&#92;&quot;:&#92;&quot;Springfield&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;population&#92;&quot;:154888,&#92;&quot;county_population&#92;&quot;:464151},{&#92;&quot;name&#92;&quot;:&#92;&quot;Cambridge&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:121186,&#92;&quot;county_population&#92;&quot;:1668956},{&#92;&quot;name&#92;&quot;:&#92;&quot;Lowell&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:120418,&#92;&quot;county_population&#92;&quot;:1668956}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;county_population&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -220,7 +220,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='ROlb-0' random-id='ce77f0af-7543-2de9-0752-c0557c6d52ee'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Sherborn&#92;&quot;,&#92;&quot;income_per_capita_dollars&#92;&quot;:352250,&#92;&quot;monthly_income&#92;&quot;:29354.2},{&#92;&quot;name&#92;&quot;:&#92;&quot;Weston&#92;&quot;,&#92;&quot;income_per_capita_dollars&#92;&quot;:340262,&#92;&quot;monthly_income&#92;&quot;:28355.2},{&#92;&quot;name&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;income_per_capita_dollars&#92;&quot;:264727,&#92;&quot;monthly_income&#92;&quot;:22060.6}]&quot;' data-total-rows='3' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;income_per_capita_dollars&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;monthly_income&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='ROlb-0' random-id='bf2ed48d-8fe0-c238-d438-3f95647e7a8a'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Sherborn&#92;&quot;,&#92;&quot;income_per_capita_dollars&#92;&quot;:352250,&#92;&quot;monthly_income&#92;&quot;:29354.2},{&#92;&quot;name&#92;&quot;:&#92;&quot;Weston&#92;&quot;,&#92;&quot;income_per_capita_dollars&#92;&quot;:340262,&#92;&quot;monthly_income&#92;&quot;:28355.2},{&#92;&quot;name&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;income_per_capita_dollars&#92;&quot;:264727,&#92;&quot;monthly_income&#92;&quot;:22060.6}]&quot;' data-total-rows='3' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;income_per_capita_dollars&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;monthly_income&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -259,7 +259,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='Vxnm-0' random-id='ec3deeed-9f1b-a4a3-e5fe-5da9fdb9d194'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;count_star()&#92;&quot;:351}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;count_star()&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='Vxnm-0' random-id='e8f7d4a2-763a-52e6-9587-5f2aeea061e4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;count_star()&#92;&quot;:351}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;count_star()&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -272,20 +272,7 @@
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='DnEU-0' random-id='d55f8aa7-285d-b5da-a11b-82bd16a17dd4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Nantucket&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Nantucket&#92;&quot;,&#92;&quot;town_population&#92;&quot;:14670,&#92;&quot;county_population&#92;&quot;:14670,&#92;&quot;population_share&#92;&quot;:100.0},{&#92;&quot;town&#92;&quot;:&#92;&quot;Boston&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;town_population&#92;&quot;:673458,&#92;&quot;county_population&#92;&quot;:793144,&#92;&quot;population_share&#92;&quot;:84.9},{&#92;&quot;town&#92;&quot;:&#92;&quot;Pittsfield&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Berkshire&#92;&quot;,&#92;&quot;town_population&#92;&quot;:43121,&#92;&quot;county_population&#92;&quot;:128726,&#92;&quot;population_share&#92;&quot;:33.5},{&#92;&quot;town&#92;&quot;:&#92;&quot;Springfield&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;town_population&#92;&quot;:154888,&#92;&quot;county_population&#92;&quot;:464151,&#92;&quot;population_share&#92;&quot;:33.4},{&#92;&quot;town&#92;&quot;:&#92;&quot;Oak Bluffs&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;town_population&#92;&quot;:5407,&#92;&quot;county_population&#92;&quot;:21061,&#92;&quot;population_share&#92;&quot;:25.7}]&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;town_population&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;county_population&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;population_share&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "Rbig",
-      "code_hash": "50ec56851b5c8147084ad92348fda7f0",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The JOIN returns 351 rows, which is the same as the number of rows in the towns table. This is because every town belongs to exactly one county and has a matching record in the counties table. Therefore, no rows are lost or duplicated during the JOIN.</span></span>"
+            "text/html": "<marimo-ui-element object-id='DnEU-0' random-id='ddc47613-d931-44d0-ba2f-86de8a7b4ec4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Nantucket&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Nantucket&#92;&quot;,&#92;&quot;town_population&#92;&quot;:14670,&#92;&quot;county_population&#92;&quot;:14670,&#92;&quot;population_share&#92;&quot;:100.0},{&#92;&quot;town&#92;&quot;:&#92;&quot;Boston&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;town_population&#92;&quot;:673458,&#92;&quot;county_population&#92;&quot;:793144,&#92;&quot;population_share&#92;&quot;:84.9},{&#92;&quot;town&#92;&quot;:&#92;&quot;Pittsfield&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Berkshire&#92;&quot;,&#92;&quot;town_population&#92;&quot;:43121,&#92;&quot;county_population&#92;&quot;:128726,&#92;&quot;population_share&#92;&quot;:33.5},{&#92;&quot;town&#92;&quot;:&#92;&quot;Springfield&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;town_population&#92;&quot;:154888,&#92;&quot;county_population&#92;&quot;:464151,&#92;&quot;population_share&#92;&quot;:33.4},{&#92;&quot;town&#92;&quot;:&#92;&quot;Oak Bluffs&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;town_population&#92;&quot;:5407,&#92;&quot;county_population&#92;&quot;:21061,&#92;&quot;population_share&#92;&quot;:25.7}]&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;town_population&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;county_population&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;population_share&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -293,6 +280,19 @@
     },
     {
       "id": "ulZA",
+      "code_hash": "dd788a41ec8639af6b33116baedc1871",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The JOIN returns 351 rows, which is the same as the number of rows in the towns table. This is because every town belongs to exactly one county and has a matching record in the counties table. Therefore, no rows are lost or duplicated during the JOIN.</span>\n<span class=\"paragraph\">Nantucket's share is exactly 100 because Nantucket is both a town and the only town in Nantucket County. Since the town's population and the county's population are the same number, dividing one by the other gives 1, or 100 percent.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ecfG",
       "code_hash": "07abec9c33d499fe7c91699eb76dac8b",
       "outputs": [
         {
@@ -305,20 +305,20 @@
       "console": []
     },
     {
-      "id": "ecfG",
+      "id": "Pvdt",
       "code_hash": "6e80cea9781686ce25645a6a7217dde3",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='DnEU-0' random-id='7d7762ca-558c-52bd-bc79-5d9a80fd241f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Weston&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26313},{&#92;&quot;name&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26237},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Lincoln&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20780},{&#92;&quot;name&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20551},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Concord&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20517},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Lexington&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20394},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Sherborn&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20018},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Belmont&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19579},{&#92;&quot;name&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19088},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Winchester&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:18272}]&quot;' data-total-rows='31' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;name_1&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='Pvdt-0' random-id='16af2002-5e53-6647-8112-d57eb8681807'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Weston&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26313},{&#92;&quot;name&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:26237},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Lincoln&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20780},{&#92;&quot;name&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20551},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Concord&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20517},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Lexington&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20394},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Sherborn&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:20018},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Belmont&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19579},{&#92;&quot;name&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Dover&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:19088},{&#92;&quot;name&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;name_1&#92;&quot;:&#92;&quot;Winchester&#92;&quot;,&#92;&quot;average_single_family_bill_dollars&#92;&quot;:18272}]&quot;' data-total-rows='31' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;name_1&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;average_single_family_bill_dollars&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "Pvdt",
+      "id": "ZBYS",
       "code_hash": "0d51f159eb971c7fdbab2bcab4ff9898",
       "outputs": [
         {
@@ -331,7 +331,7 @@
       "console": []
     },
     {
-      "id": "ZBYS",
+      "id": "aLJB",
       "code_hash": "7c2b5b41c2eb6f8785fafb3f21f0415f",
       "outputs": [
         {
@@ -344,20 +344,20 @@
       "console": []
     },
     {
-      "id": "aLJB",
+      "id": "nHfw",
       "code_hash": "a51f36aefe4285fa89ee5216dd9994f4",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='PRTD-0' random-id='3e040502-926d-858f-ba2e-62c8e34393a0'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;29202&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Columbia&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;72716&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Bentonville&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;75234&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Dallas&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;78759&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Austin&#92;&quot;}]&quot;' data-total-rows='4' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;TerritoryID&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;TerritoryDescription&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='nHfw-0' random-id='2fba0c6c-397d-0510-d476-dff44ba699c9'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;29202&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Columbia&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;72716&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Bentonville&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;75234&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Dallas&#92;&quot;},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;78759&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Austin&#92;&quot;}]&quot;' data-total-rows='4' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;TerritoryID&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;TerritoryDescription&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "nHfw",
+      "id": "xXTn",
       "code_hash": "744035161ab741a2ef96168e8f0fca03",
       "outputs": [
         {
@@ -370,20 +370,20 @@
       "console": []
     },
     {
-      "id": "xXTn",
+      "id": "AjVT",
       "code_hash": "570b103d8da3bb03be752425184e980a",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='ZBYS-0' random-id='3008e81a-df57-9a58-c0c9-81be2fe2dcbe'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;orders&#92;&quot;:16282,&#92;&quot;order_lines&#92;&quot;:609283,&#92;&quot;joined&#92;&quot;:609283}]&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;order_lines&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;joined&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='AjVT-0' random-id='681f64a3-1cfd-6267-41e1-e577bcbf05dc'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;orders&#92;&quot;:16282,&#92;&quot;order_lines&#92;&quot;:609283,&#92;&quot;joined&#92;&quot;:609283}]&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;order_lines&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;joined&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "AjVT",
+      "id": "pHFh",
       "code_hash": "ead45d452c6069c897ff784b1f0d6d45",
       "outputs": [
         {
@@ -396,7 +396,7 @@
       "console": []
     },
     {
-      "id": "pHFh",
+      "id": "NCOB",
       "code_hash": "83332e51d03f3013eaeada3e352812c5",
       "outputs": [
         {
@@ -409,20 +409,20 @@
       "console": []
     },
     {
-      "id": "NCOB",
+      "id": "aqbW",
       "code_hash": "c19dba22bdff8bdbf7280671bcca841b",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='xXTn-0' random-id='aa8995a4-8b54-963a-b4fd-038ebdf29912'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;freight&#92;&quot;:&#92;&quot;4047470.5000&#92;&quot;,&#92;&quot;freight_after_the_join&#92;&quot;:&#92;&quot;206911676.0000&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]],[&quot;freight_after_the_join&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='aqbW-0' random-id='6e8a5c0d-826b-c747-8b64-9bfc66903690'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;freight&#92;&quot;:&#92;&quot;4047470.5000&#92;&quot;,&#92;&quot;freight_after_the_join&#92;&quot;:&#92;&quot;206911676.0000&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]],[&quot;freight_after_the_join&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "aqbW",
+      "id": "TRpd",
       "code_hash": "05695bf41302f98169654167922058c7",
       "outputs": [
         {
@@ -435,7 +435,7 @@
       "console": []
     },
     {
-      "id": "TRpd",
+      "id": "TXez",
       "code_hash": "a804cab6238aec3a3c4e08a1ce929af2",
       "outputs": [
         {
@@ -448,20 +448,20 @@
       "console": []
     },
     {
-      "id": "TXez",
+      "id": "dNNg",
       "code_hash": "510f41844e882130c6a9373eab823d17",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='NCOB-0' random-id='0645aaf8-8b6d-9d6d-fba9-6a6a4d5c39eb'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;repeated_in_orders&#92;&quot;:0,&#92;&quot;repeated_in_order_details&#92;&quot;:15948}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;repeated_in_orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;repeated_in_order_details&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='dNNg-0' random-id='d46c012e-e692-06b4-dae8-432c6019bb13'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;repeated_in_orders&#92;&quot;:0,&#92;&quot;repeated_in_order_details&#92;&quot;:15948}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;repeated_in_orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;repeated_in_order_details&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "dNNg",
+      "id": "yCnT",
       "code_hash": "9f810ab059d1ab2b075e8fa20f49edae",
       "outputs": [
         {
@@ -474,7 +474,7 @@
       "console": []
     },
     {
-      "id": "yCnT",
+      "id": "wlCL",
       "code_hash": "7756ca68cc25a6add10171e461e89953",
       "outputs": [
         {
@@ -487,20 +487,20 @@
       "console": []
     },
     {
-      "id": "wlCL",
+      "id": "kqZH",
       "code_hash": "7d7731ccbc515c0bb59b07df87d2d48b",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='ouaZ-0' random-id='2a0549fc-0d72-8df7-2585-9aa2d34beafb'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;USA&#92;&quot;,&#92;&quot;orders&#92;&quot;:2328,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;573251.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Germany&#92;&quot;,&#92;&quot;orders&#92;&quot;:2193,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;537189.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;France&#92;&quot;,&#92;&quot;orders&#92;&quot;:1778,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;442055.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Brazil&#92;&quot;,&#92;&quot;orders&#92;&quot;:1683,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;418464.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;UK&#92;&quot;,&#92;&quot;orders&#92;&quot;:1280,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;326250.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Mexico&#92;&quot;,&#92;&quot;orders&#92;&quot;:899,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;228138.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Venezuela&#92;&quot;,&#92;&quot;orders&#92;&quot;:707,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;174448.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Spain&#92;&quot;,&#92;&quot;orders&#92;&quot;:691,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;172833.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Argentina&#92;&quot;,&#92;&quot;orders&#92;&quot;:535,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;140088.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Canada&#92;&quot;,&#92;&quot;orders&#92;&quot;:547,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;132277.0000&#92;&quot;}]&quot;' data-total-rows='21' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;ShipCountry&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;total_freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='kqZH-0' random-id='5e68bac3-205c-7455-3875-86e33d5707e4'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;USA&#92;&quot;,&#92;&quot;orders&#92;&quot;:2328,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;573251.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Germany&#92;&quot;,&#92;&quot;orders&#92;&quot;:2193,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;537189.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;France&#92;&quot;,&#92;&quot;orders&#92;&quot;:1778,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;442055.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Brazil&#92;&quot;,&#92;&quot;orders&#92;&quot;:1683,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;418464.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;UK&#92;&quot;,&#92;&quot;orders&#92;&quot;:1280,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;326250.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Mexico&#92;&quot;,&#92;&quot;orders&#92;&quot;:899,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;228138.7500&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Venezuela&#92;&quot;,&#92;&quot;orders&#92;&quot;:707,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;174448.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Spain&#92;&quot;,&#92;&quot;orders&#92;&quot;:691,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;172833.0000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Argentina&#92;&quot;,&#92;&quot;orders&#92;&quot;:535,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;140088.5000&#92;&quot;},{&#92;&quot;ShipCountry&#92;&quot;:&#92;&quot;Canada&#92;&quot;,&#92;&quot;orders&#92;&quot;:547,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;132277.0000&#92;&quot;}]&quot;' data-total-rows='21' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;ShipCountry&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;total_freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "kqZH",
+      "id": "wAgl",
       "code_hash": "32b9f5190b70d897e6bb17678fd2f289",
       "outputs": [
         {
@@ -513,26 +513,13 @@
       "console": []
     },
     {
-      "id": "wAgl",
+      "id": "rEll",
       "code_hash": "d24e4e3ba42a505aa2a6560272fdca73",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='zKyr-0' random-id='91c6d422-1b6e-eecb-a5f2-042203a758e6'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;usa_revenue_check&#92;&quot;:63856337.630500026}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;usa_revenue_check&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "rEll",
-      "code_hash": "1d2319ee89c09c833d914b023c17739e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='SsUF-0' random-id='ada7f08b-35e1-a74f-0040-86f151a162ac'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;revenue&#92;&quot;:13375938.975},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Confections&#92;&quot;,&#92;&quot;revenue&#92;&quot;:9335182.633000001},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Meat/Poultry&#92;&quot;,&#92;&quot;revenue&#92;&quot;:9204395.634999998},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Dairy Products&#92;&quot;,&#92;&quot;revenue&#92;&quot;:8247657.944999999},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Condiments&#92;&quot;,&#92;&quot;revenue&#92;&quot;:7840478.627500003},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Seafood&#92;&quot;,&#92;&quot;revenue&#92;&quot;:7075991.922499999},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Produce&#92;&quot;,&#92;&quot;revenue&#92;&quot;:4665531.577500001},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Grains/Cereals&#92;&quot;,&#92;&quot;revenue&#92;&quot;:4111160.315}]&quot;' data-total-rows='8' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;CategoryName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='rEll-0' random-id='b12ab935-fdee-a7ed-10d6-8671f3e4ce28'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;usa_revenue_check&#92;&quot;:63856337.630500026}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;usa_revenue_check&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -540,6 +527,19 @@
     },
     {
       "id": "dGlV",
+      "code_hash": "1d2319ee89c09c833d914b023c17739e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='dGlV-0' random-id='ced05f06-2d72-f3ea-7597-477dfbb8b6fe'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;revenue&#92;&quot;:13375938.975},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Confections&#92;&quot;,&#92;&quot;revenue&#92;&quot;:9335182.633000001},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Meat/Poultry&#92;&quot;,&#92;&quot;revenue&#92;&quot;:9204395.634999998},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Dairy Products&#92;&quot;,&#92;&quot;revenue&#92;&quot;:8247657.944999999},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Condiments&#92;&quot;,&#92;&quot;revenue&#92;&quot;:7840478.627500003},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Seafood&#92;&quot;,&#92;&quot;revenue&#92;&quot;:7075991.922499999},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Produce&#92;&quot;,&#92;&quot;revenue&#92;&quot;:4665531.577500001},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Grains/Cereals&#92;&quot;,&#92;&quot;revenue&#92;&quot;:4111160.315}]&quot;' data-total-rows='8' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;CategoryName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SdmI",
       "code_hash": "0690e5ec28d42ebd5d1d766cbe0cd056",
       "outputs": [
         {
@@ -552,20 +552,20 @@
       "console": []
     },
     {
-      "id": "SdmI",
+      "id": "lgWD",
       "code_hash": "4e6d102a38fc7a76a8ed9f28e17d79a9",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='yCnT-0' random-id='1ffbc414-6b0f-b823-75db-d8c758c9974f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Margaret&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Peacock&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1908},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Janet&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Leverling&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1846},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Nancy&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Davolio&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1846},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Steven&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Buchanan&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1804},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Laura&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Callahan&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1798},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Robert&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;King&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1789},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Andrew&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Fuller&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1771},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Anne&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Dodsworth&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1766},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Michael&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Suyama&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1754}]&quot;' data-total-rows='9' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;FirstName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;LastName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;TotalOrders&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='lgWD-0' random-id='2c31485f-c08d-7210-d682-1ab298e5c59c'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Margaret&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Peacock&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1908},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Janet&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Leverling&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1846},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Nancy&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Davolio&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1846},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Steven&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Buchanan&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1804},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Laura&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Callahan&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1798},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Robert&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;King&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1789},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Andrew&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Fuller&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1771},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Anne&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Dodsworth&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1766},{&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Michael&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Suyama&#92;&quot;,&#92;&quot;TotalOrders&#92;&quot;:1754}]&quot;' data-total-rows='9' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;FirstName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;LastName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;TotalOrders&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "lgWD",
+      "id": "yOPj",
       "code_hash": "1d9ee8fa29085c2175feb3e8ffb11f24",
       "outputs": [
         {
@@ -578,20 +578,20 @@
       "console": []
     },
     {
-      "id": "yOPj",
+      "id": "fwwy",
       "code_hash": "5eca7e34c31653e170bf0f33223b3f1b",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='yOPj-0' random-id='95420993-8420-1f9a-84bb-54c3918d90d1'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;SalesOrderID&#92;&quot;:43659,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;616.0984&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43660,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;38.8276&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43661,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;985.5530&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43662,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;867.2389&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43663,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;12.5838&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;SalesOrderID&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;OrderDate&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;Freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='fwwy-0' random-id='be15465d-f76f-4de2-ec7c-1576fb3868c9'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;SalesOrderID&#92;&quot;:43659,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;616.0984&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43660,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;38.8276&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43661,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;985.5530&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43662,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;867.2389&#92;&quot;},{&#92;&quot;SalesOrderID&#92;&quot;:43663,&#92;&quot;OrderDate&#92;&quot;:&#92;&quot;2011-05-31 00:00:00&#92;&quot;,&#92;&quot;Freight&#92;&quot;:&#92;&quot;12.5838&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;SalesOrderID&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;OrderDate&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;Freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "fwwy",
+      "id": "LJZf",
       "code_hash": "81c40dfeb6cdcfe03c502ab0937d1c4d",
       "outputs": [
         {
@@ -604,7 +604,7 @@
       "console": []
     },
     {
-      "id": "LJZf",
+      "id": "urSm",
       "code_hash": "68b329da9893e34099c7d8ad5cb9c940",
       "outputs": [
         {
@@ -617,7 +617,7 @@
       "console": []
     },
     {
-      "id": "urSm",
+      "id": "jxvo",
       "code_hash": "a7a02dc7c870020e368d094d624321a8",
       "outputs": [
         {
@@ -630,26 +630,13 @@
       "console": []
     },
     {
-      "id": "jxvo",
+      "id": "mWxS",
       "code_hash": "597b6e19a9d6d7b00c0a60718cc89877",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<pre class='text-xs'>&#x27;Copy the four lines from the Canvas page into .env first, as step 3 describes.&#x27;</pre>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "mWxS",
-      "code_hash": "add502d842b320c223490cf3c6cfd0b1",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;Copy the four lines from the Canvas page into .env first, as step 3 describes.&#x27;</pre>"
+            "text/html": "<marimo-ui-element object-id='mWxS-0' random-id='c5cac0dd-bfdf-ef93-dc9c-3e9f7c2f6d7b'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;orders&#92;&quot;:31465,&#92;&quot;order_lines&#92;&quot;:121317,&#92;&quot;joined&#92;&quot;:121317}]&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;order_lines&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;joined&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -657,12 +644,12 @@
     },
     {
       "id": "CcZR",
-      "code_hash": "20e5185fbdf99516c2c3366ff472caec",
+      "code_hash": "add502d842b320c223490cf3c6cfd0b1",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<pre class='text-xs'>&#x27;Copy the four lines from the Canvas page into .env first, as step 3 describes.&#x27;</pre>"
+            "text/html": "<marimo-ui-element object-id='CcZR-0' random-id='559cbbba-ae4c-acbb-9620-350e473fd6bb'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;freight&#92;&quot;:&#92;&quot;3183430.2518&#92;&quot;,&#92;&quot;freight_after_the_join&#92;&quot;:&#92;&quot;78690398.2031&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]],[&quot;freight_after_the_join&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -670,6 +657,19 @@
     },
     {
       "id": "YWSi",
+      "code_hash": "20e5185fbdf99516c2c3366ff472caec",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='YWSi-0' random-id='a9e45453-d944-e26d-fce1-e9ab2740512e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;customers_never_ordered&#92;&quot;:701}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;customers_never_ordered&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "zlud",
       "code_hash": "37c256d82abb9831e444cb2a6ddfc4df",
       "outputs": [
         {
@@ -682,26 +682,13 @@
       "console": []
     },
     {
-      "id": "zlud",
+      "id": "tZnO",
       "code_hash": "9b0abe34a4840076d08a3cebbb8721d7",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='Qqmd-0' random-id='72310977-a112-bfb6-812c-10444ec45bc7'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;table_name&#92;&quot;:&#92;&quot;regions&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;RegionID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;regions&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;RegionDescription&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;shippers&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;ShipperID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;shippers&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;CompanyName&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;shippers&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;Phone&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;table_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;column_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;data_type&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "tZnO",
-      "code_hash": "659feca7944df5f189e8157e1f026fd9",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='lgWD-0' random-id='5ab9949f-3f5e-31db-6896-894c66944193'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;06897&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Wilton&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;94025&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Menlo Park&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;27511&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Cary&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;32859&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Orlando&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;48084&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Troy&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;98052&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Redmond&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;03049&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Hollis&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;07960&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Morristown&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;19428&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Philadelphia&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;31406&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Savannah&#92;&quot;,&#92;&quot;employees&#92;&quot;:1}]&quot;' data-total-rows='53' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;TerritoryID&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;TerritoryDescription&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;employees&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='tZnO-0' random-id='537c5087-ee8c-51c8-065f-f6f3d97e1ede'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;table_name&#92;&quot;:&#92;&quot;regions&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;RegionID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;regions&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;RegionDescription&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;shippers&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;ShipperID&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;INTEGER&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;shippers&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;CompanyName&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;},{&#92;&quot;table_name&#92;&quot;:&#92;&quot;shippers&#92;&quot;,&#92;&quot;column_name&#92;&quot;:&#92;&quot;Phone&#92;&quot;,&#92;&quot;data_type&#92;&quot;:&#92;&quot;VARCHAR&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;table_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;column_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;data_type&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -709,12 +696,12 @@
     },
     {
       "id": "xvXZ",
-      "code_hash": "510b49b2fbbdb6776002459296ac3471",
+      "code_hash": "659feca7944df5f189e8157e1f026fd9",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='cTVh-0' random-id='cd52af7c-6b09-3896-d45f-02d5aab8e84e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;total_territories&#92;&quot;:53,&#92;&quot;zero_employee_territories&#92;&quot;:&#92;&quot;4&#92;&quot;,&#92;&quot;total_employee_territory_pairs&#92;&quot;:&#92;&quot;49&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;total_territories&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;zero_employee_territories&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]],[&quot;total_employee_territory_pairs&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='xvXZ-0' random-id='62625609-d431-a788-feaa-f76ec441262d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;06897&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Wilton&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;55439&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Minneapolis&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;27511&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Cary&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;32859&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Orlando&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;48084&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Troy&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;98052&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Redmond&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;02139&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Cambridge&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;48075&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Southfield&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;98004&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Bellevue&#92;&quot;,&#92;&quot;employees&#92;&quot;:1},{&#92;&quot;TerritoryID&#92;&quot;:&#92;&quot;95054&#92;&quot;,&#92;&quot;TerritoryDescription&#92;&quot;:&#92;&quot;Santa Clara&#92;&quot;,&#92;&quot;employees&#92;&quot;:1}]&quot;' data-total-rows='53' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;TerritoryID&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;TerritoryDescription&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;employees&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -722,6 +709,19 @@
     },
     {
       "id": "CLip",
+      "code_hash": "510b49b2fbbdb6776002459296ac3471",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='CLip-0' random-id='7e98f198-3aa7-9373-798c-99152b1961d8'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;total_territories&#92;&quot;:53,&#92;&quot;zero_employee_territories&#92;&quot;:&#92;&quot;4&#92;&quot;,&#92;&quot;total_employee_territory_pairs&#92;&quot;:&#92;&quot;49&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;total_territories&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;zero_employee_territories&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]],[&quot;total_employee_territory_pairs&quot;,[&quot;number&quot;,&quot;decimal[38,0]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "YECM",
       "code_hash": "a7592057143b06d5b1eda78114fb31c7",
       "outputs": [
         {
@@ -734,20 +734,20 @@
       "console": []
     },
     {
-      "id": "YECM",
+      "id": "cEAS",
       "code_hash": "f8e9b67ae8b3b25c0dcbd449ae064466",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='gurq-0' random-id='1bf55068-e9c7-deb5-ad45-cb248f76ee19'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;EmployeeID&#92;&quot;:4,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Margaret&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Peacock&#92;&quot;,&#92;&quot;orders&#92;&quot;:1908,&#92;&quot;territories&#92;&quot;:3},{&#92;&quot;EmployeeID&#92;&quot;:1,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Nancy&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Davolio&#92;&quot;,&#92;&quot;orders&#92;&quot;:1846,&#92;&quot;territories&#92;&quot;:2},{&#92;&quot;EmployeeID&#92;&quot;:3,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Janet&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Leverling&#92;&quot;,&#92;&quot;orders&#92;&quot;:1846,&#92;&quot;territories&#92;&quot;:4},{&#92;&quot;EmployeeID&#92;&quot;:5,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Steven&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Buchanan&#92;&quot;,&#92;&quot;orders&#92;&quot;:1804,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:8,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Laura&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Callahan&#92;&quot;,&#92;&quot;orders&#92;&quot;:1798,&#92;&quot;territories&#92;&quot;:4},{&#92;&quot;EmployeeID&#92;&quot;:7,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Robert&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;King&#92;&quot;,&#92;&quot;orders&#92;&quot;:1789,&#92;&quot;territories&#92;&quot;:10},{&#92;&quot;EmployeeID&#92;&quot;:2,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Andrew&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Fuller&#92;&quot;,&#92;&quot;orders&#92;&quot;:1771,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:9,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Anne&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Dodsworth&#92;&quot;,&#92;&quot;orders&#92;&quot;:1766,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:6,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Michael&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Suyama&#92;&quot;,&#92;&quot;orders&#92;&quot;:1754,&#92;&quot;territories&#92;&quot;:5}]&quot;' data-total-rows='9' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;EmployeeID&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;FirstName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;LastName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;territories&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='cEAS-0' random-id='41e6d67f-6219-bf01-3985-a14df88305f3'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;EmployeeID&#92;&quot;:4,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Margaret&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Peacock&#92;&quot;,&#92;&quot;orders&#92;&quot;:1908,&#92;&quot;territories&#92;&quot;:3},{&#92;&quot;EmployeeID&#92;&quot;:3,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Janet&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Leverling&#92;&quot;,&#92;&quot;orders&#92;&quot;:1846,&#92;&quot;territories&#92;&quot;:4},{&#92;&quot;EmployeeID&#92;&quot;:1,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Nancy&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Davolio&#92;&quot;,&#92;&quot;orders&#92;&quot;:1846,&#92;&quot;territories&#92;&quot;:2},{&#92;&quot;EmployeeID&#92;&quot;:5,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Steven&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Buchanan&#92;&quot;,&#92;&quot;orders&#92;&quot;:1804,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:8,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Laura&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Callahan&#92;&quot;,&#92;&quot;orders&#92;&quot;:1798,&#92;&quot;territories&#92;&quot;:4},{&#92;&quot;EmployeeID&#92;&quot;:7,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Robert&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;King&#92;&quot;,&#92;&quot;orders&#92;&quot;:1789,&#92;&quot;territories&#92;&quot;:10},{&#92;&quot;EmployeeID&#92;&quot;:2,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Andrew&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Fuller&#92;&quot;,&#92;&quot;orders&#92;&quot;:1771,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:9,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Anne&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Dodsworth&#92;&quot;,&#92;&quot;orders&#92;&quot;:1766,&#92;&quot;territories&#92;&quot;:7},{&#92;&quot;EmployeeID&#92;&quot;:6,&#92;&quot;FirstName&#92;&quot;:&#92;&quot;Michael&#92;&quot;,&#92;&quot;LastName&#92;&quot;:&#92;&quot;Suyama&#92;&quot;,&#92;&quot;orders&#92;&quot;:1754,&#92;&quot;territories&#92;&quot;:5}]&quot;' data-total-rows='9' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;EmployeeID&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;FirstName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;LastName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;territories&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "cEAS",
+      "id": "iXej",
       "code_hash": "124e2db21b2f5a6a5b8a9bdd22984cf1",
       "outputs": [
         {
@@ -760,20 +760,20 @@
       "console": []
     },
     {
-      "id": "iXej",
+      "id": "EJmg",
       "code_hash": "b1ad4955f053b78fdc176ed1d9698af4",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='hdXp-0' random-id='459b97e2-6425-407c-8e32-6ad708c40209'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CompanyName&#92;&quot;:&#92;&quot;United Package&#92;&quot;,&#92;&quot;orders&#92;&quot;:115,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;31827.7500&#92;&quot;},{&#92;&quot;CompanyName&#92;&quot;:&#92;&quot;Speedy Express&#92;&quot;,&#92;&quot;orders&#92;&quot;:112,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;29396.2500&#92;&quot;},{&#92;&quot;CompanyName&#92;&quot;:&#92;&quot;Federal Shipping&#92;&quot;,&#92;&quot;orders&#92;&quot;:101,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;26954.5000&#92;&quot;}]&quot;' data-total-rows='3' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;CompanyName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;total_freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='EJmg-0' random-id='27783355-c1c3-38b2-8fb0-fc4c8130d54d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CompanyName&#92;&quot;:&#92;&quot;United Package&#92;&quot;,&#92;&quot;orders&#92;&quot;:115,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;31827.7500&#92;&quot;},{&#92;&quot;CompanyName&#92;&quot;:&#92;&quot;Speedy Express&#92;&quot;,&#92;&quot;orders&#92;&quot;:112,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;29396.2500&#92;&quot;},{&#92;&quot;CompanyName&#92;&quot;:&#92;&quot;Federal Shipping&#92;&quot;,&#92;&quot;orders&#92;&quot;:101,&#92;&quot;total_freight&#92;&quot;:&#92;&quot;26954.5000&#92;&quot;}]&quot;' data-total-rows='3' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;CompanyName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;orders&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;total_freight&quot;,[&quot;number&quot;,&quot;decimal[38,4]&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "EJmg",
+      "id": "UmEG",
       "code_hash": "6cf7d570866bfc75125e1cd1441339d1",
       "outputs": [
         {
@@ -786,26 +786,13 @@
       "console": []
     },
     {
-      "id": "UmEG",
+      "id": "vEBW",
       "code_hash": "41785de7ce2bd59d1da0aba0c681b84d",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='Utzb-0' random-id='db7d3889-d3df-1cbd-928b-cb6b59b4dfec'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;revenue&#92;&quot;:92163184.18},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Confections&#92;&quot;,&#92;&quot;revenue&#92;&quot;:66337803.06499997},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Meat/Poultry&#92;&quot;,&#92;&quot;revenue&#92;&quot;:64881147.96950001},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Dairy Products&#92;&quot;,&#92;&quot;revenue&#92;&quot;:58018116.785000026}]&quot;' data-total-rows='4' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;CategoryName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
-      "console": []
-    },
-    {
-      "id": "vEBW",
-      "code_hash": "89fa048064eeb2f3ec80c9ebfccb7561",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='Eqdu-0' random-id='48122ea3-1d5c-cd66-b1fb-742432c10d31'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;average_category_revenue&#92;&quot;:56048329.14618752}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;average_category_revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='vEBW-0' random-id='d5c66bd0-f448-842d-2a5f-48346e88ea17'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Beverages&#92;&quot;,&#92;&quot;revenue&#92;&quot;:92163184.18},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Confections&#92;&quot;,&#92;&quot;revenue&#92;&quot;:66337803.06499998},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Meat/Poultry&#92;&quot;,&#92;&quot;revenue&#92;&quot;:64881147.96950001},{&#92;&quot;CategoryName&#92;&quot;:&#92;&quot;Dairy Products&#92;&quot;,&#92;&quot;revenue&#92;&quot;:58018116.78500002}]&quot;' data-total-rows='4' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;CategoryName&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
@@ -813,6 +800,19 @@
     },
     {
       "id": "kLmu",
+      "code_hash": "89fa048064eeb2f3ec80c9ebfccb7561",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='kLmu-0' random-id='8e93a44b-b390-dcf9-a87e-c38f9360ec9a'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;average_category_revenue&#92;&quot;:56048329.146187514}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;average_category_revenue&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "IpqN",
       "code_hash": "6f3f8d8745eeab01a685d489ebd5426e",
       "outputs": [
         {
@@ -825,7 +825,7 @@
       "console": []
     },
     {
-      "id": "IpqN",
+      "id": "dxZZ",
       "code_hash": "25e2994058a7fdc8f44ca3c28303937b",
       "outputs": [
         {
@@ -838,13 +838,13 @@
       "console": []
     },
     {
-      "id": "dxZZ",
+      "id": "dlnW",
       "code_hash": "daa4b569d174eb652a6d1cf0bc232dcd",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<pre class='text-xs'>&#x27;Copy the four lines from the Canvas page into .env first, as step 3 describes.&#x27;</pre>"
+            "text/html": "<marimo-ui-element object-id='dlnW-0' random-id='ccad5592-3483-f6c7-f4fb-7bc12766bcd8'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;products_never_sold&#92;&quot;:238}]&quot;' data-total-rows='1' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;products_never_sold&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],

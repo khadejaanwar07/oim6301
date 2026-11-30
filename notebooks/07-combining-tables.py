@@ -247,6 +247,8 @@ def _(ask, towns_database):
 def _(mo):
     mo.md(r"""
     The JOIN returns 351 rows, which is the same as the number of rows in the towns table. This is because every town belongs to exactly one county and has a matching record in the counties table. Therefore, no rows are lost or duplicated during the JOIN.
+
+    Nantucket's share is exactly 100 because Nantucket is both a town and the only town in Nantucket County. Since the town's population and the county's population are the same number, dividing one by the other gives 1, or 100 percent.
     """)
     return
 
