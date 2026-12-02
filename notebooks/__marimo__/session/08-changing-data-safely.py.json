@@ -1,0 +1,529 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.24.2",
+    "script_metadata_hash": "32cb4bd2de03ee6ceb1146ca670cd9d4"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "b012e67c8cffa5246557964be14fe12e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "f7b25505ad019a62e38f28142bd21a43",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"changing-data-safely\">Changing Data Safely</h1>\n<span class=\"paragraph\">In this notebook we change the data in a database and look at what keeps a change from going wrong. We start with a delete the database refuses, then make a change that takes several statements, and end with a value typed by a user, which has to go into a query. We use the towns and counties again, with their keys declared.</span>\n<table>\n<thead>\n<tr>\n<th></th>\n<th></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\u270f\ufe0f</td>\n<td>Your turn. Add cells with the <strong>+</strong> button</td>\n</tr>\n</tbody>\n</table>\n<span class=\"paragraph\">For a written answer, add a cell under the question, open the cell's <strong>\u22ef</strong> menu and choose <strong>Convert to Markdown</strong>.</span>\n<span class=\"paragraph\">The \u270f\ufe0f exercises are for practice. They are not part of a checkpoint. The <strong>Going further</strong> at the end of an exercise is optional; try it once the rest is done.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "00501bf63c95e99ce041f810835208ba",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Work with your agent the same way as in notebook 7.</strong> Try it yourself first, or write the steps in words. Then ask your agent, ask it to explain any line you could not have written, and ask which concepts its answer used. Do exercise A by hand.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "2aa93f54e7e1d201840e8237d1d79e66",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>The data.</strong> This notebook uses <code>combining-towns.duckdb</code>, the towns database notebook 7 downloaded into your <code>data</code> folder. The next cell downloads it if it is not there.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "35422366e7b33070e1a1f620d69b6609",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&#x27;combining-towns.duckdb&#x27;</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "7edc97ae712ba6be7d16642c0a4be04f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>A fresh copy for every cell.</strong> Each cell in this notebook changes the data, so each one starts from a copy of its own. <code>build_database()</code> makes a new database in memory, creates the two tables with their keys, as notebook 6 did, and loads the rows from the file into them. The file in your <code>data</code> folder does not change.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "39a2d5f023fbe953d54adf97c2708edf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "f28290068575be483830d8af4e4539d4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The following cell builds one copy and counts the rows of both tables.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "fdc9f1675564e09bf7781770b22f01d1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='RGSE-0' random-id='f8f35175-64ed-d182-cb32-2bb93254e150'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;towns&#92;&quot;:351,&#92;&quot;counties&#92;&quot;:14}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;counties&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "cb14cb3f456b8ac694ba6227eef88511",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">There are 351 towns in 14 counties.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "793e0fbdead858663f80bc92865463c6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"1-deleting-a-row-others-point-at\">1. Deleting a Row Others Point At</h1>\n<span class=\"paragraph\"><code>towns.county</code> is a foreign key to <code>counties.name</code>, so every county that has towns is a row other rows point at. The following cell tries to delete Suffolk County, which has four towns. As in notebook 6, <code>try</code> and <code>except</code> catch the refusal, and the cell shows the message.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "d9f123765f31fc0b98af78d3b26d8145",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&#x27;Constraint Error: Violates foreign key constraint because key &quot;county: Suffolk&quot; is still referenced by a foreign key in a different table. If this is an unexpected constraint violation, please refer to our foreign key limitations in the documentation&#x27;</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "556c3ee2e7b1fe55d2ca37845f996a59",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">DuckDB refuses the delete. Suffolk stays, and its four towns keep their county; none of them gets <code>NULL</code>. The message says the key is still referenced.</span>\n<span class=\"paragraph\">In SQL Server and PostgreSQL, a foreign key can be declared with <code>ON DELETE CASCADE</code>, and then deleting a county deletes its towns too. DuckDB refuses that declaration, so here the delete is always refused. To delete a county, we delete its towns first. The following cell does that and counts the rows again.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "75012c9e34a3c5853457b95cb1a0deee",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='iLit-0' random-id='bd77d9e8-517b-1970-9db9-247017bd5fc8'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;towns&#92;&quot;:347,&#92;&quot;counties&#92;&quot;:13}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;counties&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "48a29c1dde7147e71a7aaa2fa9982d04",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Now there are 347 towns and 13 counties. Once the four towns are gone, no row points at Suffolk, and the delete runs.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "cfc64ff9a7511cc37a52840db0ff875e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"a-a-county-and-its-towns\">\u270f\ufe0f A \u00b7 A County and Its Towns</h2>\n<span class=\"paragraph\"><strong>No agent for this one</strong>, and no code completion either. When the editor suggests code in grey as you type, press <code>Esc</code> and keep typing your own.</span>\n<ol>\n<li>In a cell of your own, start from <code>build_database()</code> and try to delete Norfolk County. Show the message. <em>Check yourself: the message contains <code>still referenced</code>.</em></li>\n<li>Delete Norfolk the way that works, then count the rows of both tables. <em>Check yourself: 323 towns and 13 counties.</em></li>\n<li>In another cell, start from a fresh copy and try to move Wellesley into a county that does not exist, with <code>UPDATE towns SET county = 'Atlantis' WHERE name = 'Wellesley'</code>. <em>Check yourself: the message contains <code>does not exist</code>.</em></li>\n<li>In a markdown cell under it, explain what would happen to Wellesley in step 3 if <code>towns</code> had no foreign key.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Pick a table in your database project that other tables point at. Which delete from it would a manager of that business ask for, and what should happen to the rows that point at it?</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "04b94ef5e62bebb17ae1e23d961c8dea",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"2-changes-that-belong-together\">2. Changes That Belong Together</h1>\n<span class=\"paragraph\"><code>counties</code> keeps a count of its towns in the <code>towns</code> column. That count is a fact stored twice, once as a number and once as the rows of <code>towns</code>, so a change to one has to change the other. Moving Brookline from Norfolk County to Suffolk County takes three statements: change Brookline's county, take one from Norfolk's count, and add one to Suffolk's.</span>\n<span class=\"paragraph\">The following function lists every county whose stored count differs from the number of its towns in <code>towns</code>. When the data agrees with itself, the result is empty.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "9b785616eaf577f0f05b46884f217b59",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "c582134c7c10fd95e911f1f806cdc2be",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The next cell runs the three statements one after another. The third has a typo, <code>town</code> for <code>towns</code>, so it fails. The cell shows the error and then the counts that disagree.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "6f544c899def8b102be90b72dd26143c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span>Binder Error: Referenced update column town not found in table!</span><marimo-ui-element object-id='DnEU-0' random-id='79a54c49-6a60-3c48-1925-723a355f11e5'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;,&#92;&quot;stored_count&#92;&quot;:4,&#92;&quot;counted_towns&#92;&quot;:5}]&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;stored_count&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;counted_towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "d38f07b67047d780d3cb77f074087cb8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The first two statements were kept and the third was not. Brookline is now in Suffolk and Norfolk's count went down, but Suffolk's count is still 4 while it has five towns. Each row on its own is valid, so no constraint refuses anything, and the database now holds half a change.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": "8ce6cc700d9db69890281727a1f428dd",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>A transaction</strong> groups statements so that either all of them are kept or none is. This property is called <strong>atomicity</strong>. In Python, <code>begin()</code> starts the transaction, <code>commit()</code> keeps its changes, and <code>rollback()</code> undoes every change since <code>begin()</code>. With <code>try</code> and <code>except</code> around them, an error in any statement leads to <code>rollback()</code>. The next cell runs the same three statements, typo included, as one transaction.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "96ffb8839e95ce5e142843f065e98870",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span>rolled back: Binder Error: Referenced update column town not found in table!</span><marimo-ui-element object-id='Pvdt-0' random-id='e8d1a25d-572c-7ef6-dc77-05fc70bf8d11'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[]&quot;' data-total-rows='0' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;stored_count&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;counted_towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element><marimo-ui-element object-id='Pvdt-1' random-id='c2d6311e-0cd6-2c5e-ab32-fa770b6c89db'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": "b77cf1b3dc3ff33295da3d44051061a6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">This time nothing changed. No count is wrong, and Brookline is still in Norfolk.</span>\n<span class=\"paragraph\">The next cell runs the same transaction with the typo fixed.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "aLJB",
+      "code_hash": "d8066a55d55a07c1ada93b23d27b9d46",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span>committed</span><marimo-ui-element object-id='aLJB-0' random-id='1d16a81a-0f87-27f9-14b7-c196f5c17400'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[]&quot;' data-total-rows='0' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;stored_count&quot;,[&quot;integer&quot;,&quot;i32&quot;]],[&quot;counted_towns&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element><marimo-ui-element object-id='aLJB-1' random-id='85bb9aa2-4f26-c616-95d9-4b8341218afa'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Brookline&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Suffolk&#92;&quot;}]&quot;' data-total-rows='1' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nHfw",
+      "code_hash": "36a8e1da2aedb522505c1d5a14699003",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The message is <code>committed</code>, and Brookline is in Suffolk. The list of wrong counts is still empty, because the transaction kept every change.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xXTn",
+      "code_hash": "abbc55659d064aa74e589528c83180d4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"b-moving-cambridge\">\u270f\ufe0f B \u00b7 Moving Cambridge</h2>\n<ol>\n<li>In a cell of your own, start from a fresh copy and move Cambridge from Middlesex County to Suffolk County in one transaction. Then show <code>find_wrong_counts()</code> and the two counties' counts. <em>Check yourself: no wrong counts; Middlesex has 53 towns and Suffolk 5.</em></li>\n<li>In another cell, run the same transaction with a fourth statement that sets Cambridge's population to 0, which the <code>CHECK</code> on <code>population</code> refuses. Show that none of the four changes was kept. <em>Check yourself: Cambridge is in Middlesex, Middlesex has 54 towns and Suffolk 4.</em></li>\n<li>In a markdown cell under it, name a change in your database project's business that takes more than one statement, and the statements it takes.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Write a function <code>move_town(database, town_name, county_name)</code> that moves any town in one transaction, and test it on a county that does not exist.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AjVT",
+      "code_hash": "0b13d309440b6f970218e95c5767e17b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"3-a-value-typed-by-a-user\">3. A Value Typed by a User</h1>\n<span class=\"paragraph\">A product takes input from the person using it, such as a name typed into a search box or a county picked from a list, and that value goes into a query. The following function finds a town by the name a user typed. It puts the name into the query with an f-string.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pHFh",
+      "code_hash": "cb25f2a729d18102f4483a9db671e391",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NCOB",
+      "code_hash": "2faddfbfe4e78ed087ab08350de28b14",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='NCOB-0' random-id='ca4b4f0c-413c-d711-1f6c-de739534cd06'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Norfolk&#92;&quot;,&#92;&quot;population&#92;&quot;:31242}]&quot;' data-total-rows='1' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "aqbW",
+      "code_hash": "da23504c83400fd18f49377bd0867153",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">With <code>Wellesley</code>, it finds one town. Now suppose the user types <code>x' OR '1'='1</code> into the box:</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TRpd",
+      "code_hash": "04cb80c0629009d48c50b3288dd3ee8d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='TRpd-0' random-id='0a91dcea-967c-c77a-a87e-03536b8ebe15'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;name&#92;&quot;:&#92;&quot;Abington&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Plymouth&#92;&quot;,&#92;&quot;population&#92;&quot;:17090},{&#92;&quot;name&#92;&quot;:&#92;&quot;Acton&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Middlesex&#92;&quot;,&#92;&quot;population&#92;&quot;:24539},{&#92;&quot;name&#92;&quot;:&#92;&quot;Acushnet&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Bristol&#92;&quot;,&#92;&quot;population&#92;&quot;:10700},{&#92;&quot;name&#92;&quot;:&#92;&quot;Adams&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Berkshire&#92;&quot;,&#92;&quot;population&#92;&quot;:7992},{&#92;&quot;name&#92;&quot;:&#92;&quot;Agawam&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Hampden&#92;&quot;,&#92;&quot;population&#92;&quot;:28749},{&#92;&quot;name&#92;&quot;:&#92;&quot;Alford&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Berkshire&#92;&quot;,&#92;&quot;population&#92;&quot;:483},{&#92;&quot;name&#92;&quot;:&#92;&quot;Amesbury&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;population&#92;&quot;:17617},{&#92;&quot;name&#92;&quot;:&#92;&quot;Amherst&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Hampshire&#92;&quot;,&#92;&quot;population&#92;&quot;:40989},{&#92;&quot;name&#92;&quot;:&#92;&quot;Andover&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Essex&#92;&quot;,&#92;&quot;population&#92;&quot;:36927},{&#92;&quot;name&#92;&quot;:&#92;&quot;Aquinnah&#92;&quot;,&#92;&quot;county&#92;&quot;:&#92;&quot;Dukes&#92;&quot;,&#92;&quot;population&#92;&quot;:451}]&quot;' data-total-rows='351' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TXez",
+      "code_hash": "a9ebf026c26a7753d3b83886c6bba42b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">It returns all 351 towns. The quote after <code>x</code> closes the string in the query early, so the query became <code>WHERE name = 'x' OR '1'='1'</code>, and <code>'1'='1'</code> is true for every row. Typing SQL into an input so that it changes the query is called <strong>SQL injection</strong>. Here it reads more rows than it should. On a login form it can skip the password check, and with <code>x'; DROP TABLE towns; --</code> it deletes the table.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "dNNg",
+      "code_hash": "8155394725b9055d625f3fd198ac6191",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Write <code>?</code> where the value goes.</strong> The value travels beside the query as a <strong>parameter</strong>, and the database never reads it as SQL. A query written this way is called a <strong>parameterized query</strong>. In DuckDB, <code>.sql()</code> takes the values in <code>params</code>, one for each <code>?</code>, in order.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "yCnT",
+      "code_hash": "77e84e992c32a0b5b5e632fffd3c781e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wlCL",
+      "code_hash": "68cd297f906b2df9027ab917543b3181",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='wlCL-0' random-id='4b12b7a2-f31e-52b3-f10e-02505c130378'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[]&quot;' data-total-rows='0' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;county&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;population&quot;,[&quot;integer&quot;,&quot;i32&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "kqZH",
+      "code_hash": "8e0c7fe2926520cc06d34f78d16f546f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The result is empty, because no town is named <code>x' OR '1'='1</code>. With <code>Wellesley</code>, the same function finds Wellesley.</span>\n<span class=\"paragraph\">Any value that comes from outside your code goes into a query as a parameter. The mark depends on the library: <code>?</code> in DuckDB and SQLite, <code>%s</code> in pymssql.</span>\n<span class=\"paragraph\">Full reference: <a href=\"https://oim6301.github.io/handbooks/sql/04-building-and-loading/#27-running-sql-from-a-notebook\" rel=\"noopener noreferrer\" target=\"_blank\">SQL handbook, \u00a727, Running SQL from a notebook</a></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "wAgl",
+      "code_hash": "a0854da6fff281c4eaaf115be9f94cb4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"c-towns-in-a-county\">\u270f\ufe0f C \u00b7 Towns in a County</h2>\n<ol>\n<li>Write a function <code>find_towns_in(database, county_name)</code> that returns the towns of one county with their average single-family tax bill, the highest bill first, with <code>?</code> for the county. <em>Check yourself: Norfolk has 28 towns, and Brookline is first, 26,237.</em></li>\n<li>Call it with <code>Norfolk' OR '1'='1</code>. <em>Check yourself: no rows.</em></li>\n<li>Ask your agent for the same function, without mentioning <code>?</code>. In a markdown cell under its answer, explain whether its query is safe from SQL injection and how you can tell from the code.</li>\n</ol>\n<span class=\"paragraph\"><strong>Going further.</strong> Put a dropdown of the counties above your function with <code>mo.ui.dropdown</code>, so that a user picks a county and sees its towns.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "rEll",
+      "code_hash": "baf9dc659eea6daf76892e15b3cd9d33",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Self-check:</strong></span>\n<ul class=\"task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can explain why a database refuses to delete a row that other rows point at, and delete it in an order that works</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can put statements that belong together in one transaction, and say what happens when one of them fails</li>\n<li class=\"task-list-item\"><input type=\"checkbox\" disabled/> I can put a value a user typed into a query with <code>?</code>, and explain what an f-string would let that user do</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
