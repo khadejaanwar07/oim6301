@@ -1,7 +1,7 @@
 {
   "version": "1",
   "metadata": {
-    "marimo_version": "0.24.2",
+    "marimo_version": "0.26.1",
     "script_metadata_hash": "e98f67ea9246902b06c02f6b14d80026"
   },
   "cells": [
@@ -20,15 +20,8 @@
     },
     {
       "id": "MJUe",
-      "code_hash": "c4cdda877dd6454750fcb42a4643e65c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -59,28 +52,14 @@
     },
     {
       "id": "lEQa",
-      "code_hash": "644b135bb6fc2cfc026077a5babdcd8c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;town-taxes.duckdb&#x27;</pre>"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
       "id": "PKri",
-      "code_hash": "a5b33aa8067553035946db87439f2cea",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[351, [\"Barnstable\", \"Berkshire\", \"Bristol\", \"Dukes\", \"Essex\", \"Franklin\", \"Hampden\", \"Hampshire\", \"Middlesex\", \"Nantucket\", \"Norfolk\", \"Plymouth\", \"Suffolk\", \"Worcester\"]]"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -98,15 +77,8 @@
     },
     {
       "id": "SFPL",
-      "code_hash": "43b6b1f5283c6bbec802350c36d5a43c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -124,15 +96,8 @@
     },
     {
       "id": "RGSE",
-      "code_hash": "05fce1b30588fd86e3d0efdd50992e1f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[[\"e\", 24], [\"a\", 20], [\"i\", 14], [\"n\", 8], [\" \", 5]]"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -150,15 +115,8 @@
     },
     {
       "id": "emfo",
-      "code_hash": "c1117025bc5c8a08dd5c3312ffcd858d",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
@@ -176,32 +134,18 @@
     },
     {
       "id": "nWHF",
-      "code_hash": "a12d863506970fe0a0921a8647797226",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[[\"gardordon\", \"bugry\", \"omorurald\", \"gr\", \"nd\", \"m\", \"but\", \"gelatr\", \"neasty\", \"lld\", \"arilstre\", \"ltiey\"], \"0 of 12 are real towns\"]"
-          }
-        }
-      ],
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "BCfe",
-      "code_hash": "3ba34c2185f41e2c3a22b880119af00a",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[[\"m\", \"wan\", \"bon\", \"burton\", \"werin\"], [\"gashfinachestin\", \"nblepexfonen\", \"nttesh\", \"pstechun\", \"nh stpe\"]]"
-          }
-        }
-      ],
+      "id": "iLit",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "RJir",
+      "id": "ZHCJ",
       "code_hash": "5d54e55b2a1e400d33ea19d6048e89cd",
       "outputs": [
         {
@@ -214,7 +158,7 @@
       "console": []
     },
     {
-      "id": "BpfG",
+      "id": "ROlb",
       "code_hash": "625a98396af5d2e98e4aed45ae8fc953",
       "outputs": [
         {
@@ -227,7 +171,7 @@
       "console": []
     },
     {
-      "id": "iLit",
+      "id": "qnkX",
       "code_hash": "a25f8100f433ea96a4206a8e1f6c3edf",
       "outputs": [
         {
@@ -240,20 +184,13 @@
       "console": []
     },
     {
-      "id": "ZHCJ",
-      "code_hash": "ea25a53bebf03bace0f7f3aa39caf0c7",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='ZHCJ-0' random-id='0a9b2a1c-a5b3-06af-874a-73bd8b8dfa41'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;letters looked at&#92;&quot;:1,&#92;&quot;possible contexts&#92;&quot;:27,&#92;&quot;seen in the names&#92;&quot;:27,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;4%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;0%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:2,&#92;&quot;possible contexts&#92;&quot;:729,&#92;&quot;seen in the names&#92;&quot;:362,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;33%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;4%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:3,&#92;&quot;possible contexts&#92;&quot;:19683,&#92;&quot;seen in the names&#92;&quot;:1104,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;74%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;32%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:4,&#92;&quot;possible contexts&#92;&quot;:531441,&#92;&quot;seen in the names&#92;&quot;:1555,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;87%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;76%&#92;&quot;},{&#92;&quot;letters looked at&#92;&quot;:5,&#92;&quot;possible contexts&#92;&quot;:14348907,&#92;&quot;seen in the names&#92;&quot;:1786,&#92;&quot;only one next letter&#92;&quot;:&#92;&quot;90%&#92;&quot;,&#92;&quot;copies of a real town&#92;&quot;:&#92;&quot;93%&#92;&quot;}]&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;letters looked at&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;possible contexts&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;seen in the names&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;only one next letter&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;copies of a real town&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "id": "TqIu",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "ROlb",
+      "id": "Vxnm",
       "code_hash": "bad52e22ecbd3c9d086b9a99ed44ace5",
       "outputs": [
         {
@@ -266,7 +203,7 @@
       "console": []
     },
     {
-      "id": "qnkX",
+      "id": "DnEU",
       "code_hash": "d028cb69402cc6b28a67c759af03f6b3",
       "outputs": [
         {
@@ -279,20 +216,13 @@
       "console": []
     },
     {
-      "id": "TqIu",
-      "code_hash": "f83162dcefeb0c4daa73f4b29716ffb4",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='TqIu-0' random-id='e39a5642-2193-0779-09b1-1fcc0b141964'><marimo-button data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eSave input.txt and scripts/microgpt.py&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-kind='&quot;neutral&quot;' data-disabled='false' data-full-width='false'></marimo-button></marimo-ui-element>"
-          }
-        }
-      ],
+      "id": "ulZA",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "Vxnm",
+      "id": "ecfG",
       "code_hash": "cdeda96f435a8d3632820d3c42bda152",
       "outputs": [
         {
@@ -305,7 +235,7 @@
       "console": []
     },
     {
-      "id": "jDxx",
+      "id": "Pvdt",
       "code_hash": "06e14239fcd1f2a7d9784c36f7780361",
       "outputs": [
         {
@@ -318,7 +248,7 @@
       "console": []
     },
     {
-      "id": "DnEU",
+      "id": "ZBYS",
       "code_hash": "b9177302270640f2e6d161796af33289",
       "outputs": [
         {
@@ -331,7 +261,20 @@
       "console": []
     },
     {
-      "id": "ulZA",
+      "id": "Kfpi",
+      "code_hash": "3b14088e1ef8d08637f81c09a9f7c9cc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"part-3-experimenting-with-temperature-and-training-steps\">Part 3: Experimenting with Temperature and Training Steps</h3>\n<h4 id=\"original-model-1000-training-steps-temperature-05\">Original Model: 1,000 Training Steps, Temperature = 0.5</h4>\n<span class=\"paragraph\">The original model was trained on 351 Massachusetts town and city names. After 1,000 training steps, the model reported a final step loss of 2.9837. It generated names such as \u201cbongham,\u201d \u201cbratham,\u201d \u201cwentham,\u201d and \u201cneston,\u201d demonstrating that it learned common naming patterns, particularly suffixes such as \u201c-ham\u201d and \u201c-ton.\u201d However, names such as \u201clesthiad\u201d and \u201coropon\u201d were less realistic, indicating that the model had not perfectly learned the naming structure.</span>\n<h4 id=\"experiment-1-1000-training-steps-temperature-10\">Experiment 1: 1,000 Training Steps, Temperature = 1.0</h4>\n<span class=\"paragraph\">Increasing the temperature from 0.5 to 1.0 resulted in more diverse and unpredictable town names. The model generated unusual names such as \u201cnoudrhanf,\u201d \u201ceasthbrkfilesher,\u201d \u201cnyunorwl,\u201d and \u201csanckbre.\u201d Compared to the original model, these names contained more irregular spelling combinations and greater variation in length.</span>\n<span class=\"paragraph\">However, names such as \u201cdeatham,\u201d \u201csamfierd,\u201d and \u201cdestoton\u201d still reflected recognizable town-naming patterns. The final training loss remained unchanged at 2.9837, demonstrating that temperature affects the generation process rather than the training process.</span>\n<h4 id=\"experiment-2-200-training-steps-temperature-10\">Experiment 2: 200 Training Steps, Temperature = 1.0</h4>\n<span class=\"paragraph\">Reducing the number of training steps from 1,000 to 200 resulted in less structured and less realistic town names. Examples include \u201cnlndter,\u201d \u201cfurbifld,\u201d \u201ceaxtertelgld,\u201d and \u201cawabdeartor.\u201d Compared to the previous experiments, these names contained fewer recognizable naming patterns and more irregular character combinations.</span>\n<span class=\"paragraph\">Some names, such as \u201cchasong\u201d and \u201cuintharn,\u201d still resembled plausible town names, suggesting that the model learned some patterns despite the reduced training.</span>\n<span class=\"paragraph\">The final step loss was 2.6507. Although this was lower than the original model's loss of 2.9837, it does not necessarily indicate better performance because the reported loss is based on an individual training example rather than the entire dataset.</span>\n<h4 id=\"conclusion\">Conclusion</h4>\n<span class=\"paragraph\">The experiments demonstrate how temperature and training duration influence the quality and diversity of generated names. The original model produced the most recognizable naming patterns, while increasing temperature resulted in more diverse and unpredictable names. Reducing the number of training steps further decreased the realism and structure of the generated names. Overall, temperature controls randomness during generation, whereas training steps influence the model's ability to learn patterns from the training data.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "aLJB",
       "code_hash": "c664e5d4d14761311f20b888583e9741",
       "outputs": [
         {
@@ -344,20 +287,13 @@
       "console": []
     },
     {
-      "id": "ecfG",
-      "code_hash": "069a4a60af0e1971135b659823683e5e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;The client is ready.&#x27;</pre>"
-          }
-        }
-      ],
+      "id": "nHfw",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "Pvdt",
+      "id": "xXTn",
       "code_hash": "b19e7bb0a8cb559261e1877981cbffed",
       "outputs": [
         {
@@ -370,33 +306,19 @@
       "console": []
     },
     {
-      "id": "ZBYS",
-      "code_hash": "7a199360c3531dd9921a3e3c0accc5ed",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "id": "AjVT",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "aLJB",
-      "code_hash": "f2ec8a421cf8149630fa7247dca7ab58",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Here are a few scenarios for a family with two children looking at a ~$800,000 house near Boston. The key trade-off is commute distance vs. square footage vs. school quality.</span>\n<span class=\"paragraph\"><strong>What $800K buys near Boston (2025):</strong></span>\n<table>\n<thead>\n<tr>\n<th>Area</th>\n<th>Typical $800K home</th>\n<th>Commute to downtown</th>\n<th>Schools</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Boston proper</strong> (West Roxbury, Roslindale, Hyde Park)</td>\n<td>3 bed / 1.5\u20132 bath, ~1,400\u20131,800 sq ft, small yard</td>\n<td>30\u201345 min by commuter rail</td>\n<td>Boston Public Schools (variable; some strong options)</td>\n</tr>\n<tr>\n<td><strong>Inner suburbs</strong> (Arlington, Watertown, Belmont edges)</td>\n<td>3 bed / 1.5 bath, ~1,300\u20131,600 sq ft, often needs updates</td>\n<td>20\u201335 min</td>\n<td>Strong, especially Arlington/Belmont</td>\n</tr>\n<tr>\n<td><strong>Mid suburbs</strong> (Natick, Framingham, Woburn, Billerica)</td>\n<td>3\u20134 bed / 2 bath, ~1,800\u20132,200 sq ft, decent yard</td>\n<td>35\u201350 min</td>\n<td>Good to very good</td>\n</tr>\n<tr>\n<td><strong>Further out</strong> (Marlborough, Lowell, Brockton, Attleboro)</td>\n<td>4 bed / 2.5 bath, ~2,200\u20132,800 sq ft, larger lot</td>\n<td>50\u201375 min</td>\n<td>Mixed;</td>\n</tr>\n</tbody>\n</table></span>"
-          }
-        }
-      ],
+      "id": "pHFh",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "nHfw",
+      "id": "NCOB",
       "code_hash": "97b2e626f32a96ebc29e142d81181ca6",
       "outputs": [
         {
@@ -409,20 +331,13 @@
       "console": []
     },
     {
-      "id": "xXTn",
-      "code_hash": "899834b17ed75ed90bd2825a3a769639",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-json-output data-json-data='{&quot;model&quot;:&quot;deepseek/deepseek-v4.1-flash-1017&quot;,&quot;max_tokens&quot;:300,&quot;thinking&quot;:{&quot;type&quot;:&quot;disabled&quot;},&quot;messages&quot;:[{&quot;role&quot;:&quot;user&quot;,&quot;content&quot;:&quot;Two children, a house around 800,000 dollars, close to Boston.&quot;}]}' data-value-types='&quot;json&quot;'></marimo-json-output>"
-          }
-        }
-      ],
+      "id": "aqbW",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "AjVT",
+      "id": "TRpd",
       "code_hash": "03e30951ef4399117e07cd664b72fe25",
       "outputs": [
         {
@@ -435,33 +350,19 @@
       "console": []
     },
     {
-      "id": "pHFh",
-      "code_hash": "43da005138844b9ba2baba9a3aa7e767",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "id": "TXez",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "NCOB",
-      "code_hash": "4bf34f554c2e15c0f323525cbcc1dbc2",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"price\": 800000, \"county\": null}"
-          }
-        }
-      ],
+      "id": "dNNg",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "aqbW",
+      "id": "yCnT",
       "code_hash": "ab23f65325a672a291545cb0520e5355",
       "outputs": [
         {
@@ -474,20 +375,13 @@
       "console": []
     },
     {
-      "id": "TRpd",
-      "code_hash": "104627ccc85ed80ae871ffb8d08f91f9",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[{\"price\": 800000, \"county\": null}, {\"price\": 800000, \"county\": null}, {\"price\": 800000, \"county\": null}]"
-          }
-        }
-      ],
+      "id": "wlCL",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "TXez",
+      "id": "kqZH",
       "code_hash": "b580fb8c942dc863940f686d1e26a7fe",
       "outputs": [
         {
@@ -500,20 +394,13 @@
       "console": []
     },
     {
-      "id": "dNNg",
-      "code_hash": "896ae22fd6554bea84d9b80654e9fc5e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[[], [\"the price is not a number: 'about 800k'\", \"not a county in the database: 'Boston'\"]]"
-          }
-        }
-      ],
+      "id": "wAgl",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "yCnT",
+      "id": "rEll",
       "code_hash": "19abc211da0876cfb651e6f7923a1ca0",
       "outputs": [
         {
@@ -526,20 +413,13 @@
       "console": []
     },
     {
-      "id": "wlCL",
-      "code_hash": "8b8992bb82ad5a1b63f325bd166aebbb",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[28, 351]"
-          }
-        }
-      ],
+      "id": "dGlV",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "kqZH",
+      "id": "SdmI",
       "code_hash": "7eee2c67cc877485ba1a75add655bf2e",
       "outputs": [
         {
@@ -552,20 +432,13 @@
       "console": []
     },
     {
-      "id": "wAgl",
-      "code_hash": "209cc59f384515b2c38f2b34293ac77f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"what the model wrote\": {\"price\": 500000, \"county\": null}, \"problems check_values finds\": [], \"towns with the f-string\": 0}"
-          }
-        }
-      ],
+      "id": "lgWD",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "rEll",
+      "id": "yOPj",
       "code_hash": "f31bf8a7f91600a9578e7aebf6e8ce03",
       "outputs": [
         {
@@ -578,20 +451,13 @@
       "console": []
     },
     {
-      "id": "dGlV",
-      "code_hash": "73ab3ef74f897315d65b4a4f14b7e0f1",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[28, 0]"
-          }
-        }
-      ],
+      "id": "fwwy",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "SdmI",
+      "id": "LJZf",
       "code_hash": "248f7e142ca6380ddb6a930c35df5da9",
       "outputs": [
         {
@@ -604,33 +470,19 @@
       "console": []
     },
     {
-      "id": "lgWD",
-      "code_hash": "6fdda05ceff02e2fafd6debe06a942eb",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "id": "urSm",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "yOPj",
-      "code_hash": "b2e98182ee88c0b69e74b03673c322d4",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;Which part of Massachusetts? Name a town or a county.&#x27;</pre>"
-          }
-        }
-      ],
+      "id": "jxvo",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "fwwy",
+      "id": "mWxS",
       "code_hash": "8a8db74913553dfb5a49d5775149d9c7",
       "outputs": [
         {
@@ -643,20 +495,13 @@
       "console": []
     },
     {
-      "id": "LJZf",
-      "code_hash": "afddc647b6441bbb643fb496b646db5e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='LJZf-0' random-id='ac850185-a11a-2015-5166-49556790fd68'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Canton&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:7800,&#92;&quot;typical_home_value&#92;&quot;:868560,&#92;&quot;income_per_person&#92;&quot;:73374},{&#92;&quot;town&#92;&quot;:&#92;&quot;Norwood&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:7856,&#92;&quot;typical_home_value&#92;&quot;:719477,&#92;&quot;income_per_person&#92;&quot;:58355},{&#92;&quot;town&#92;&quot;:&#92;&quot;Braintree&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8048,&#92;&quot;typical_home_value&#92;&quot;:726203,&#92;&quot;income_per_person&#92;&quot;:52904},{&#92;&quot;town&#92;&quot;:&#92;&quot;Weymouth&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8096,&#92;&quot;typical_home_value&#92;&quot;:613486,&#92;&quot;income_per_person&#92;&quot;:45212},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8136,&#92;&quot;typical_home_value&#92;&quot;:2020758,&#92;&quot;income_per_person&#92;&quot;:212430}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;tax_on_this_house&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;typical_home_value&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;income_per_person&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "id": "CcZR",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "urSm",
+      "id": "YWSi",
       "code_hash": "a6899f5ee1fea675f4fa3d283b80b4df",
       "outputs": [
         {
@@ -669,20 +514,13 @@
       "console": []
     },
     {
-      "id": "jxvo",
-      "code_hash": "750cb6b49ec2f17748c01ccc78db4b99",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[\"lowest tax\", \"text/html:<marimo-ui-element object-id='jxvo-0' random-id='7d3dbce8-62cc-40e1-b7e9-c76884b560af'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;town&#92;&quot;:&#92;&quot;Canton&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:7800,&#92;&quot;typical_home_value&#92;&quot;:868560,&#92;&quot;income_per_person&#92;&quot;:73374},{&#92;&quot;town&#92;&quot;:&#92;&quot;Norwood&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:7856,&#92;&quot;typical_home_value&#92;&quot;:719477,&#92;&quot;income_per_person&#92;&quot;:58355},{&#92;&quot;town&#92;&quot;:&#92;&quot;Braintree&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8048,&#92;&quot;typical_home_value&#92;&quot;:726203,&#92;&quot;income_per_person&#92;&quot;:52904},{&#92;&quot;town&#92;&quot;:&#92;&quot;Weymouth&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8096,&#92;&quot;typical_home_value&#92;&quot;:613486,&#92;&quot;income_per_person&#92;&quot;:45212},{&#92;&quot;town&#92;&quot;:&#92;&quot;Wellesley&#92;&quot;,&#92;&quot;tax_on_this_house&#92;&quot;:8136,&#92;&quot;typical_home_value&#92;&quot;:2020758,&#92;&quot;income_per_person&#92;&quot;:212430}]&quot;' data-total-rows='5' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;town&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;tax_on_this_house&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;typical_home_value&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;income_per_person&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>\"]"
-          }
-        }
-      ],
+      "id": "zlud",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "mWxS",
+      "id": "tZnO",
       "code_hash": "2b50d3c493e4f7106e70ed7b15b3b9a8",
       "outputs": [
         {
@@ -695,33 +533,19 @@
       "console": []
     },
     {
-      "id": "CcZR",
-      "code_hash": "e15f1731634a1c69b34d01b2245330f7",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;County: Norfolk. Price of the house: $800,000. Towns compared: 28. Lowest tax: Canton, $7,800. Highest tax: Sharon, $13,720.&#x27;</pre>"
-          }
-        }
-      ],
+      "id": "xvXZ",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "YWSi",
-      "code_hash": "950bfd753ae12791c2dcb0b93ecee032",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"explanation\": \"In Norfolk County, a $800,000 home would pay $7,800 in Canton, the lowest among the 28 towns compared, versus $13,720 in Sharon, the highest.\", \"numbers not in the facts\": []}"
-          }
-        }
-      ],
+      "id": "CLip",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "zlud",
+      "id": "YECM",
       "code_hash": "cb8300b197365243d2f259a3a09aa2c4",
       "outputs": [
         {
@@ -734,46 +558,25 @@
       "console": []
     },
     {
-      "id": "AseB",
-      "code_hash": "88fc63f591aa8cfc3e9205bd704482de",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"price\": 600000, \"county\": null}"
-          }
-        }
-      ],
+      "id": "cEAS",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "jeRR",
-      "code_hash": "e6f089f66b30a8c9c463abec20d6c6bf",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;Which part of Massachusetts? Name a town or a county.&#x27;</pre>"
-          }
-        }
-      ],
+      "id": "iXej",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "ysEl",
-      "code_hash": "a7b40edc97161a54fba6eefa7d78e948",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[{\"price\": 800000, \"town\": null}, []]"
-          }
-        }
-      ],
+      "id": "EJmg",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "QodZ",
+      "id": "UmEG",
       "code_hash": "f82b85de9b2bcefd7816bd3ed8cfa26c",
       "outputs": [
         {
@@ -786,7 +589,7 @@
       "console": []
     },
     {
-      "id": "Qvcv",
+      "id": "vEBW",
       "code_hash": "3ef27d093180fe3ef277de70bb3ef4e4",
       "outputs": [
         {
@@ -799,33 +602,19 @@
       "console": []
     },
     {
-      "id": "uGdo",
-      "code_hash": "005d8b4fa76b4a9f6d3e984d2b0c2520",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;highest income&#x27;</pre>"
-          }
-        }
-      ],
+      "id": "kLmu",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "zDlk",
-      "code_hash": "64684b92c62d07fd36ddb66b7407fd8c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>&#x27;highest income&#x27;</pre>"
-          }
-        }
-      ],
+      "id": "IpqN",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "MtGE",
+      "id": "dxZZ",
       "code_hash": "b889de0e5c2521445fbf70385223fc74",
       "outputs": [
         {
@@ -838,20 +627,13 @@
       "console": []
     },
     {
-      "id": "mTgg",
-      "code_hash": "cafc8d2b49373321012e65447fe2fe76",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"explanation\": \"In Norfolk County, a $800,000 home would carry annual property taxes ranging from about $7,800 in Canton to $13,720 in Sharon across the 28 towns compared. That means your tax bill could vary by nearly $6,000 a year depending on which town you choose.\", \"numbers not in the facts\": [\"6,000\"]}"
-          }
-        }
-      ],
+      "id": "dlnW",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "tZnO",
+      "id": "TTti",
       "code_hash": "f5479a9580c2480ecfd3c66432f06f5c",
       "outputs": [
         {
@@ -864,33 +646,19 @@
       "console": []
     },
     {
-      "id": "xvXZ",
-      "code_hash": "c54b0100d819176123a26d5b1341f705",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<pre class='text-xs'>6</pre>"
-          }
-        }
-      ],
+      "id": "RKFZ",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "CLip",
-      "code_hash": "97a950d79a796887ec7597a424d939f1",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/html": "<marimo-ui-element object-id='CLip-0' random-id='7c88c863-9a3c-b320-8b42-e7d503704efb'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;kind&#92;&quot;:&#92;&quot;a county by name&#92;&quot;,&#92;&quot;sentence&#92;&quot;:&#92;&quot;We want a house in Norfolk County for about &#36;650,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;650,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;650000 Norfolk&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;kind&#92;&quot;:&#92;&quot;the price in words&#92;&quot;,&#92;&quot;sentence&#92;&quot;:&#92;&quot;Our budget is half a million and we like Salem.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;500,000 Essex&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;500000 Essex&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;kind&#92;&quot;:&#92;&quot;a town, not a county&#92;&quot;,&#92;&quot;sentence&#92;&quot;:&#92;&quot;Close to Amherst for my job at the university, &#36;550,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;550,000 Hampshire&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;550000 Hampshire&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;kind&#92;&quot;:&#92;&quot;a town named like another county&#92;&quot;,&#92;&quot;sentence&#92;&quot;:&#92;&quot;Something in Franklin, around 450k.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;450,000 Norfolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;450000 Franklin&#92;&quot;,&#92;&quot;right&#92;&quot;:false},{&#92;&quot;kind&#92;&quot;:&#92;&quot;part of Boston&#92;&quot;,&#92;&quot;sentence&#92;&quot;:&#92;&quot;A condo in Dorchester for &#36;550,000.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;550,000 Suffolk&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;550000 Suffolk&#92;&quot;,&#92;&quot;right&#92;&quot;:true},{&#92;&quot;kind&#92;&quot;:&#92;&quot;no place at all&#92;&quot;,&#92;&quot;sentence&#92;&quot;:&#92;&quot;We have two kids and about &#36;800,000 to spend.&#92;&quot;,&#92;&quot;expected&#92;&quot;:&#92;&quot;800,000 None&#92;&quot;,&#92;&quot;the model&#92;&quot;:&#92;&quot;800000 None&#92;&quot;,&#92;&quot;right&#92;&quot;:true}]&quot;' data-total-rows='6' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;kind&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;sentence&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;expected&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;the model&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;right&quot;,[&quot;boolean&quot;,&quot;bool&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
-          }
-        }
-      ],
+      "id": "IaQp",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "YECM",
+      "id": "IWgg",
       "code_hash": "b6daee16131a700bb5e4f95a73e56bc2",
       "outputs": [
         {
@@ -903,20 +671,13 @@
       "console": []
     },
     {
-      "id": "cEAS",
-      "code_hash": "f53135bff289c2f389b1bc822b90d182",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"right\": \"5 of 6\", \"input tokens\": 625, \"output tokens\": 100, \"at most, in dollars\": \"text/plain+float:0.000615\"}"
-          }
-        }
-      ],
+      "id": "fCoF",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "iXej",
+      "id": "LkGn",
       "code_hash": "1c6f169de87b310b40e9b91d3ac0c4d3",
       "outputs": [
         {
@@ -929,20 +690,13 @@
       "console": []
     },
     {
-      "id": "sCMj",
-      "code_hash": "d1645279aff7159532855584ea8858ae",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "{\"price\": 700000, \"county\": null}"
-          }
-        }
-      ],
+      "id": "zVRe",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "AjXc",
+      "id": "woaO",
       "code_hash": "d5458201cfc3c998f23ccf165717a9d2",
       "outputs": [
         {
@@ -955,7 +709,7 @@
       "console": []
     },
     {
-      "id": "jSHP",
+      "id": "HnMC",
       "code_hash": "20b50afe31c37441519066afec48aabb",
       "outputs": [
         {
@@ -968,7 +722,7 @@
       "console": []
     },
     {
-      "id": "EJmg",
+      "id": "wadT",
       "code_hash": "a57f5a059bb36440f30715e4e8a3f06f",
       "outputs": [
         {
@@ -981,20 +735,13 @@
       "console": []
     },
     {
-      "id": "UmEG",
-      "code_hash": "865d1103deca4f3a1789403fb4dab4cf",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "id": "VCRE",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "vEBW",
+      "id": "hgqU",
       "code_hash": "089060aa5dc3d5bae2f4452380a6a37d",
       "outputs": [
         {
@@ -1007,20 +754,13 @@
       "console": []
     },
     {
-      "id": "kLmu",
-      "code_hash": "112b9e18167809cc99ffcb4f1bf3b0c2",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[\"text/html:<marimo-ui-element object-id='kLmu-0' random-id='59c37327-f991-79c2-f033-68466eeb7cd7'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;turn&#92;&quot;:1,&#92;&quot;stop_reason&#92;&quot;:&#92;&quot;tool_use&#92;&quot;,&#92;&quot;blocks&#92;&quot;:&#92;&quot;tool_use&#92;&quot;,&#92;&quot;tokens read&#92;&quot;:322},{&#92;&quot;turn&#92;&quot;:2,&#92;&quot;stop_reason&#92;&quot;:&#92;&quot;end_turn&#92;&quot;,&#92;&quot;blocks&#92;&quot;:&#92;&quot;text&#92;&quot;,&#92;&quot;tokens read&#92;&quot;:390}]&quot;' data-total-rows='2' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;turn&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;stop_reason&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;blocks&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;tokens read&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>\", \"{\\\"price\\\": 800000, \\\"county\\\": \\\"Middlesex\\\"}\"]"
-          }
-        }
-      ],
+      "id": "PSUk",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "IpqN",
+      "id": "mfOT",
       "code_hash": "8d07ad672f017b5f2307c7730910e210",
       "outputs": [
         {
@@ -1033,20 +773,13 @@
       "console": []
     },
     {
-      "id": "QLMY",
-      "code_hash": "9de13fc5b0884b668be2889d67a067cd",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "application/json": "[\"text/html:<marimo-ui-element object-id='QLMY-0' random-id='db5689ea-d06e-b608-9408-2de3357acec0'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;turn&#92;&quot;:1,&#92;&quot;stop_reason&#92;&quot;:&#92;&quot;tool_use&#92;&quot;,&#92;&quot;blocks&#92;&quot;:&#92;&quot;text, tool_use&#92;&quot;,&#92;&quot;tokens read&#92;&quot;:309},{&#92;&quot;turn&#92;&quot;:2,&#92;&quot;stop_reason&#92;&quot;:&#92;&quot;end_turn&#92;&quot;,&#92;&quot;blocks&#92;&quot;:&#92;&quot;text&#92;&quot;,&#92;&quot;tokens read&#92;&quot;:440}]&quot;' data-total-rows='2' data-total-columns='4' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;turn&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;stop_reason&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;blocks&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;tokens read&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>\", \"{\\\"price\\\": 800000, \\\"county\\\": \\\"Middlesex\\\"}\"]"
-          }
-        }
-      ],
+      "id": "vGiW",
+      "code_hash": null,
+      "outputs": [],
       "console": []
     },
     {
-      "id": "FktY",
+      "id": "SYQT",
       "code_hash": "b47f29df29b62b4acb26c2cbae6fc22a",
       "outputs": [
         {
@@ -1059,7 +792,7 @@
       "console": []
     },
     {
-      "id": "dxZZ",
+      "id": "bMrW",
       "code_hash": "a5bd990bbe3c4449cc40e9c4622fbd10",
       "outputs": [
         {
@@ -1072,7 +805,7 @@
       "console": []
     },
     {
-      "id": "dlnW",
+      "id": "PSQn",
       "code_hash": "4bdf19d75b098f4a87f52f629791d26b",
       "outputs": [
         {
