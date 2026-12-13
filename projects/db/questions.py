@@ -233,7 +233,7 @@ def _(mo):
 
 @app.cell
 def _(ask):
-    ask("""
+    q4_result = ask("""
         WITH product_totals AS (
             SELECT
                 order_id,
@@ -273,8 +273,8 @@ def _(ask):
                (pt.product_total + COALESCE(ot.option_total, 0))) > 0.001
         ORDER BY o.order_id
     """)
-    return
-
+    q4_result
+    return (q4_result,)
 
 @app.cell(hide_code=True)
 def _(mo):
@@ -458,7 +458,7 @@ def _(mo):
 
 @app.cell
 def _(ask):
-    ask("""
+    q9_result = ask("""
         WITH line_totals AS (
             SELECT
                 ol.order_id,
@@ -488,8 +488,8 @@ def _(ask):
         GROUP BY o.channel
         ORDER BY total_revenue DESC
     """)
-    return
-
+    q9_result
+    return (q9_result,)
 
 @app.cell(hide_code=True)
 def _(mo):
@@ -548,46 +548,28 @@ def _(mo):
 
 
 @app.cell
-def _(ask):
-    ask("""
-        WITH channel_revenue AS (
-            SELECT SUM(amount) AS total
-            FROM (
-                SELECT
-                    o.channel,
-                    SUM(ol.quantity * ol.unit_price) AS amount
-                FROM orders o
-                JOIN order_lines ol ON o.order_id = ol.order_id
-                GROUP BY o.channel
+def _(ask, mo, q9_result):
+    q9_original = round(float(q9_result["total_revenue"].sum()), 2)
 
-                UNION ALL
+    q9_independent = float(ask("""
+        SELECT ROUND(
+            (SELECT SUM(quantity * unit_price)
+             FROM order_lines)
+            +
+            (SELECT SUM(ol.quantity * lo.price_charged)
+             FROM order_lines ol
+             JOIN line_options lo ON ol.line_id = lo.line_id),
+            2
+        ) AS total_revenue
+    """).item())
 
-                SELECT
-                    o.channel,
-                    SUM(ol.quantity * lo.price_charged) AS amount
-                FROM orders o
-                JOIN order_lines ol ON o.order_id = ol.order_id
-                JOIN line_options lo ON ol.line_id = lo.line_id
-                GROUP BY o.channel
-            )
-        ),
-        independent_total AS (
-            SELECT
-                (SELECT SUM(quantity * unit_price)
-                 FROM order_lines)
-                +
-                (SELECT SUM(ol.quantity * lo.price_charged)
-                 FROM order_lines ol
-                 JOIN line_options lo ON ol.line_id = lo.line_id)
-                AS total
-        )
-        SELECT
-            ROUND(c.total, 2) AS channel_revenue,
-            ROUND(i.total, 2) AS independent_revenue,
-            ROUND(c.total - i.total, 2) AS difference,
-            ABS(c.total - i.total) < 0.01 AS numbers_match
-        FROM channel_revenue c
-        CROSS JOIN independent_total i
+    mo.md(f"""
+    | Verification | Result |
+    |---|---:|
+    | Original Question 9 revenue | ${q9_original:,.2f} |
+    | Independently calculated revenue | ${q9_independent:,.2f} |
+    | Difference | ${q9_original - q9_independent:,.2f} |
+    | Numbers match | {abs(q9_original - q9_independent) < 0.01} |
     """)
     return
 
@@ -595,14 +577,16 @@ def _(ask):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    I checked Question 9 by calculating total revenue in two different ways. First, I added revenue from counter and app orders. Then I calculated revenue directly from the order lines and their add-ons. Both methods gave $24,775.09, with a difference of $0.00, which confirms that the revenue totals match.
+    I verified Question 9 by summing the revenue directly from its original query result and independently calculating total revenue from order lines and add-ons. Both methods returned $24,775.09, with a difference of $0.00. If the original revenue total is incorrect, the verification returns False.
     """)
     return
 
 
 @app.cell
-def _(ask):
-    ask("""
+def _(ask, mo, q4_result):
+    q4_original_ids = sorted(q4_result["order_id"].to_list())
+
+    q4_independent = ask("""
         WITH order_amounts AS (
             SELECT
                 o.order_id,
@@ -619,28 +603,31 @@ def _(ask):
                         ON ol.line_id = lo.line_id
                     WHERE ol.order_id = o.order_id
                 ), 0) AS order_total,
-
-                COALESCE((
+                (
                     SELECT SUM(p.amount)
                     FROM payments p
                     WHERE p.order_id = o.order_id
-                ), 0) AS payment_total
+                ) AS payment_total
             FROM orders o
-        ),
-        mismatches AS (
-            SELECT order_id
-            FROM order_amounts
-            WHERE ABS(payment_total - order_total) > 0.001
         )
-        SELECT
-            COUNT(*) AS mismatches_found,
-            2 AS expected_mismatches,
-            STRING_AGG(CAST(order_id AS VARCHAR), ', '
-                       ORDER BY order_id) AS order_ids,
-            COUNT(*) = 2
-            AND COUNT(*) FILTER (WHERE order_id IN (1, 2)) = 2
-                AS check_passed
-        FROM mismatches
+        SELECT order_id
+        FROM order_amounts
+        WHERE payment_total IS NULL
+           OR ABS(payment_total - order_total) > 0.001
+        ORDER BY order_id
+    """)
+
+    q4_independent_ids = sorted(q4_independent["order_id"].to_list())
+
+    mo.md(f"""
+    | Verification | Result |
+    |---|---|
+    | Original Question 4 mismatch count | {len(q4_original_ids)} |
+    | Independent mismatch count | {len(q4_independent_ids)} |
+    | Original order IDs | {q4_original_ids} |
+    | Independent order IDs | {q4_independent_ids} |
+    | Expected order IDs from Part A | [1, 2] |
+    | Check passed | {q4_original_ids == q4_independent_ids == [1, 2]} |
     """)
     return
 
@@ -648,10 +635,9 @@ def _(ask):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    I also checked the payment mismatches from Question 4 using a separate calculation of each order's purchase total and payments. The query identified exactly two mismatches, Orders 1 and 2, which matches the errors I intentionally created in `make_data.py`.
+    I verified Question 4 by comparing the order IDs returned by its original query with an independent calculation of order totals and payments. Both methods identified exactly two mismatches, Orders 1 and 2, consistent with the errors intentionally introduced in Part A. The check returns False if the original and independent results do not match.
     """)
     return
-
 
 @app.cell(hide_code=True)
 def _(mo):
